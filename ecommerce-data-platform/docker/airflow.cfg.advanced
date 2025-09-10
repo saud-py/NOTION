@@ -1,0 +1,36 @@
+[core]
+dags_folder = /opt/airflow/dags
+base_log_folder = /opt/airflow/logs
+logging_level = INFO
+executor = LocalExecutor
+sql_alchemy_conn = postgresql+psycopg2://airflow:airflow@postgres/airflow
+load_examples = False
+max_active_runs_per_dag = 1
+
+[scheduler]
+dag_dir_list_interval = 300
+child_process_timeout = 600
+catchup_by_default = False
+
+[webserver]
+base_url = http://localhost:8080
+web_server_port = 8080
+secret_key = advanced_ecommerce_key
+
+[email]
+email_backend = airflow.utils.email.send_email_smtp
+
+[smtp]
+smtp_host = localhost
+smtp_starttls = True
+smtp_ssl = False
+smtp_port = 587
+
+[celery]
+worker_concurrency = 4
+
+[operators]
+default_owner = data-team
+default_cpus = 1
+default_ram = 512
+default_disk = 512

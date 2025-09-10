@@ -1,0 +1,55 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+.terraform.lock.hcl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Docker
+.dockerignore
+
+# Airflow
+logs/
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+
+# AWS
+.aws/
+terraform_outputs.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lambda packages
+lambda_packages/
+*.zip
+
+# Test outputs
+lambda_test_output.json
+test_payload.json
+
+# Data files (can be large)
+data/*.csv
+data/*.json
+
+# Docker volumes
+postgres_db_volume/

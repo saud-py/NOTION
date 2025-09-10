@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,email,registration_date,city,state,country
+CUST_000001,Jane,Smith,customer1@email.com,2025-04-18,Houston,TX,USA
+CUST_000002,Mike,Johnson,customer2@email.com,2024-09-24,Dallas,CA,USA
+CUST_000003,Maria,Miller,customer3@email.com,2025-08-20,New York,CA,USA
+CUST_000004,Sarah,Brown,customer4@email.com,2024-12-21,San Jose,NY,USA
+CUST_000005,Alex,Brown,customer5@email.com,2024-10-08,Dallas,TX,USA
+CUST_000006,Sarah,Davis,customer6@email.com,2024-11-08,Phoenix,NY,USA
+CUST_000007,Mike,Miller,customer7@email.com,2025-03-15,Phoenix,IL,USA
+CUST_000008,Sarah,Garcia,customer8@email.com,2025-07-15,Los Angeles,TX,USA
+CUST_000009,Jane,Garcia,customer9@email.com,2025-03-13,San Jose,AZ,USA
+CUST_000010,John,Davis,customer10@email.com,2024-12-05,Los Angeles,TX,USA
+CUST_000011,Jane,Rodriguez,customer11@email.com,2025-04-08,San Jose,PA,USA
+CUST_000012,Maria,Brown,customer12@email.com,2024-09-10,Los Angeles,NY,USA
+CUST_000013,Sarah,Jones,customer13@email.com,2025-07-27,Houston,CA,USA
+CUST_000014,Chris,Jones,customer14@email.com,2025-01-16,Philadelphia,IL,USA
+CUST_000015,Lisa,Garcia,customer15@email.com,2025-05-21,Phoenix,CA,USA
+CUST_000016,Maria,Williams,customer16@email.com,2024-12-06,Houston,IL,USA
+CUST_000017,Emma,Miller,customer17@email.com,2025-04-20,Dallas,TX,USA
+CUST_000018,Lisa,Smith,customer18@email.com,2025-05-11,New York,PA,USA
+CUST_000019,Chris,Jones,customer19@email.com,2025-08-03,Houston,CA,USA
+CUST_000020,Lisa,Brown,customer20@email.com,2024-10-05,San Diego,TX,USA
+CUST_000021,Emma,Williams,customer21@email.com,2025-04-23,Chicago,TX,USA
+CUST_000022,Alex,Rodriguez,customer22@email.com,2025-04-24,San Jose,TX,USA
+CUST_000023,Maria,Miller,customer23@email.com,2025-03-04,Houston,IL,USA
+CUST_000024,Alex,Davis,customer24@email.com,2025-07-21,New York,CA,USA
+CUST_000025,Mike,Williams,customer25@email.com,2024-09-22,San Antonio,CA,USA
+CUST_000026,Jane,Miller,customer26@email.com,2025-02-22,San Jose,CA,USA
+CUST_000027,Alex,Jones,customer27@email.com,2024-11-26,New York,CA,USA
+CUST_000028,Alex,Jones,customer28@email.com,2024-10-12,Philadelphia,CA,USA
+CUST_000029,David,Miller,customer29@email.com,2025-06-17,San Diego,NY,USA
+CUST_000030,David,Rodriguez,customer30@email.com,2025-06-06,Dallas,CA,USA
+CUST_000031,David,Rodriguez,customer31@email.com,2024-10-29,Houston,IL,USA
+CUST_000032,Lisa,Williams,customer32@email.com,2024-12-03,Dallas,NY,USA
+CUST_000033,Maria,Garcia,customer33@email.com,2024-12-29,New York,CA,USA
+CUST_000034,Lisa,Jones,customer34@email.com,2025-05-06,New York,TX,USA
+CUST_000035,Maria,Johnson,customer35@email.com,2025-07-24,San Diego,CA,USA
+CUST_000036,Alex,Williams,customer36@email.com,2025-07-02,San Diego,TX,USA
+CUST_000037,Mike,Jones,customer37@email.com,2024-12-09,San Jose,TX,USA
+CUST_000038,Sarah,Rodriguez,customer38@email.com,2024-09-17,Houston,AZ,USA
+CUST_000039,Chris,Garcia,customer39@email.com,2025-01-24,Dallas,CA,USA
+CUST_000040,Jane,Brown,customer40@email.com,2025-05-13,Los Angeles,PA,USA
+CUST_000041,John,Martinez,customer41@email.com,2024-11-26,Houston,CA,USA
+CUST_000042,Sarah,Smith,customer42@email.com,2025-07-31,New York,TX,USA
+CUST_000043,Jane,Smith,customer43@email.com,2025-03-20,Los Angeles,TX,USA
+CUST_000044,Sarah,Jones,customer44@email.com,2024-09-28,San Diego,TX,USA
+CUST_000045,Alex,Williams,customer45@email.com,2024-11-17,San Jose,CA,USA
+CUST_000046,Sarah,Davis,customer46@email.com,2025-02-09,Houston,CA,USA
+CUST_000047,Jane,Miller,customer47@email.com,2025-03-08,San Antonio,TX,USA
+CUST_000048,Emma,Smith,customer48@email.com,2024-09-26,Los Angeles,NY,USA
+CUST_000049,Chris,Garcia,customer49@email.com,2025-07-12,Houston,TX,USA
+CUST_000050,Sarah,Rodriguez,customer50@email.com,2025-01-19,Chicago,TX,USA
+CUST_000051,Mike,Jones,customer51@email.com,2025-01-12,Houston,CA,USA
+CUST_000052,Emma,Rodriguez,customer52@email.com,2025-07-17,New York,TX,USA
+CUST_000053,John,Johnson,customer53@email.com,2025-05-07,Chicago,TX,USA
+CUST_000054,Emma,Davis,customer54@email.com,2025-05-19,San Antonio,NY,USA
+CUST_000055,Mike,Miller,customer55@email.com,2025-09-04,San Antonio,AZ,USA
+CUST_000056,Emma,Jones,customer56@email.com,2025-02-01,Dallas,CA,USA
+CUST_000057,Mike,Brown,customer57@email.com,2025-04-07,Houston,NY,USA
+CUST_000058,Maria,Rodriguez,customer58@email.com,2025-08-05,Philadelphia,NY,USA
+CUST_000059,John,Martinez,customer59@email.com,2025-01-04,Dallas,TX,USA
+CUST_000060,Mike,Smith,customer60@email.com,2024-12-19,Los Angeles,IL,USA
+CUST_000061,Jane,Martinez,customer61@email.com,2025-08-02,Houston,TX,USA
+CUST_000062,Jane,Martinez,customer62@email.com,2025-05-02,San Jose,CA,USA
+CUST_000063,John,Martinez,customer63@email.com,2025-07-26,San Antonio,CA,USA
+CUST_000064,Maria,Rodriguez,customer64@email.com,2025-03-28,Phoenix,TX,USA
+CUST_000065,Lisa,Brown,customer65@email.com,2025-04-23,San Antonio,IL,USA
+CUST_000066,David,Davis,customer66@email.com,2025-03-28,Los Angeles,NY,USA
+CUST_000067,Emma,Martinez,customer67@email.com,2024-11-21,Los Angeles,CA,USA
+CUST_000068,Alex,Brown,customer68@email.com,2024-12-20,Phoenix,IL,USA
+CUST_000069,Lisa,Johnson,customer69@email.com,2025-05-03,Philadelphia,AZ,USA
+CUST_000070,Mike,Davis,customer70@email.com,2024-12-01,Phoenix,CA,USA
+CUST_000071,Alex,Smith,customer71@email.com,2024-09-29,Dallas,AZ,USA
+CUST_000072,Jane,Williams,customer72@email.com,2025-04-23,Los Angeles,CA,USA
+CUST_000073,Alex,Williams,customer73@email.com,2025-04-19,Phoenix,CA,USA
+CUST_000074,Sarah,Garcia,customer74@email.com,2025-05-24,Phoenix,TX,USA
+CUST_000075,Emma,Jones,customer75@email.com,2025-08-10,Los Angeles,TX,USA
+CUST_000076,David,Smith,customer76@email.com,2025-09-04,Philadelphia,IL,USA
+CUST_000077,David,Williams,customer77@email.com,2025-01-22,Dallas,TX,USA
+CUST_000078,Alex,Smith,customer78@email.com,2025-07-10,Los Angeles,IL,USA
+CUST_000079,Alex,Smith,customer79@email.com,2025-02-28,San Jose,TX,USA
+CUST_000080,Mike,Miller,customer80@email.com,2025-07-02,New York,AZ,USA
+CUST_000081,Lisa,Smith,customer81@email.com,2025-03-06,Houston,TX,USA
+CUST_000082,Jane,Garcia,customer82@email.com,2024-11-23,San Antonio,CA,USA
+CUST_000083,Mike,Brown,customer83@email.com,2025-06-14,Chicago,TX,USA
+CUST_000084,John,Williams,customer84@email.com,2025-03-19,San Antonio,TX,USA
+CUST_000085,David,Williams,customer85@email.com,2024-09-11,Los Angeles,TX,USA
+CUST_000086,John,Davis,customer86@email.com,2025-05-15,Houston,CA,USA
+CUST_000087,Lisa,Jones,customer87@email.com,2025-05-12,Houston,NY,USA
+CUST_000088,Sarah,Miller,customer88@email.com,2025-03-21,Phoenix,CA,USA
+CUST_000089,David,Garcia,customer89@email.com,2024-10-12,Dallas,TX,USA
+CUST_000090,Alex,Garcia,customer90@email.com,2025-08-22,Los Angeles,AZ,USA
+CUST_000091,Mike,Martinez,customer91@email.com,2025-04-23,New York,CA,USA
+CUST_000092,Maria,Miller,customer92@email.com,2025-03-13,Philadelphia,TX,USA
+CUST_000093,Maria,Rodriguez,customer93@email.com,2025-07-08,San Antonio,CA,USA
+CUST_000094,Sarah,Jones,customer94@email.com,2025-08-14,San Antonio,NY,USA
+CUST_000095,Alex,Rodriguez,customer95@email.com,2024-09-19,Houston,PA,USA
+CUST_000096,Chris,Johnson,customer96@email.com,2024-09-30,Philadelphia,CA,USA
+CUST_000097,Lisa,Johnson,customer97@email.com,2025-04-05,Dallas,AZ,USA
+CUST_000098,Chris,Garcia,customer98@email.com,2025-02-11,Phoenix,TX,USA
+CUST_000099,Mike,Brown,customer99@email.com,2025-02-02,San Antonio,IL,USA
+CUST_000100,Maria,Martinez,customer100@email.com,2025-04-04,San Antonio,TX,USA
+CUST_000101,John,Jones,customer101@email.com,2025-04-12,Houston,TX,USA
+CUST_000102,Maria,Martinez,customer102@email.com,2024-10-05,Philadelphia,CA,USA
+CUST_000103,Emma,Davis,customer103@email.com,2024-09-25,Houston,TX,USA
+CUST_000104,Emma,Williams,customer104@email.com,2024-10-03,Los Angeles,AZ,USA
+CUST_000105,Alex,Martinez,customer105@email.com,2025-03-18,Los Angeles,TX,USA
+CUST_000106,David,Brown,customer106@email.com,2025-05-27,Chicago,NY,USA
+CUST_000107,John,Brown,customer107@email.com,2025-01-05,San Jose,CA,USA
+CUST_000108,Emma,Miller,customer108@email.com,2024-10-18,San Jose,TX,USA
+CUST_000109,Chris,Davis,customer109@email.com,2025-02-13,Houston,IL,USA
+CUST_000110,John,Johnson,customer110@email.com,2025-01-31,Houston,IL,USA
+CUST_000111,Alex,Davis,customer111@email.com,2025-08-11,Dallas,TX,USA
+CUST_000112,Jane,Davis,customer112@email.com,2025-06-29,San Diego,TX,USA
+CUST_000113,Alex,Martinez,customer113@email.com,2025-03-27,San Diego,CA,USA
+CUST_000114,Alex,Miller,customer114@email.com,2024-11-29,San Diego,IL,USA
+CUST_000115,Emma,Davis,customer115@email.com,2025-04-26,Houston,AZ,USA
+CUST_000116,Alex,Davis,customer116@email.com,2024-10-20,Houston,AZ,USA
+CUST_000117,Emma,Johnson,customer117@email.com,2025-04-12,Houston,AZ,USA
+CUST_000118,Lisa,Garcia,customer118@email.com,2024-12-03,Los Angeles,IL,USA
+CUST_000119,Mike,Brown,customer119@email.com,2025-02-21,Chicago,TX,USA
+CUST_000120,Jane,Miller,customer120@email.com,2025-02-09,Philadelphia,TX,USA
+CUST_000121,Emma,Miller,customer121@email.com,2025-08-05,Houston,TX,USA
+CUST_000122,Chris,Martinez,customer122@email.com,2024-09-14,New York,CA,USA
+CUST_000123,Chris,Davis,customer123@email.com,2025-09-02,Philadelphia,AZ,USA
+CUST_000124,Chris,Miller,customer124@email.com,2024-12-04,Dallas,CA,USA
+CUST_000125,Sarah,Davis,customer125@email.com,2025-05-16,Phoenix,TX,USA
+CUST_000126,Emma,Smith,customer126@email.com,2025-02-18,Philadelphia,TX,USA
+CUST_000127,Mike,Davis,customer127@email.com,2025-07-02,San Jose,TX,USA
+CUST_000128,John,Miller,customer128@email.com,2024-11-06,San Jose,NY,USA
+CUST_000129,Jane,Miller,customer129@email.com,2025-06-28,San Diego,IL,USA
+CUST_000130,John,Jones,customer130@email.com,2025-02-23,Philadelphia,TX,USA
+CUST_000131,Emma,Garcia,customer131@email.com,2025-03-17,San Antonio,AZ,USA
+CUST_000132,Chris,Jones,customer132@email.com,2025-07-26,San Diego,NY,USA
+CUST_000133,Alex,Smith,customer133@email.com,2025-03-10,Houston,CA,USA
+CUST_000134,John,Smith,customer134@email.com,2025-05-02,Houston,NY,USA
+CUST_000135,Maria,Williams,customer135@email.com,2025-05-06,Chicago,CA,USA
+CUST_000136,Jane,Martinez,customer136@email.com,2025-05-17,San Diego,AZ,USA
+CUST_000137,Lisa,Williams,customer137@email.com,2024-10-30,San Jose,CA,USA
+CUST_000138,Mike,Jones,customer138@email.com,2025-07-12,San Jose,NY,USA
+CUST_000139,David,Martinez,customer139@email.com,2024-09-24,San Antonio,TX,USA
+CUST_000140,Sarah,Johnson,customer140@email.com,2024-11-06,Houston,CA,USA
+CUST_000141,David,Martinez,customer141@email.com,2025-07-06,San Jose,NY,USA
+CUST_000142,Lisa,Rodriguez,customer142@email.com,2025-01-29,Philadelphia,CA,USA
+CUST_000143,Alex,Garcia,customer143@email.com,2025-08-30,San Antonio,CA,USA
+CUST_000144,Jane,Miller,customer144@email.com,2025-03-04,San Diego,IL,USA
+CUST_000145,Chris,Williams,customer145@email.com,2024-12-12,Phoenix,CA,USA
+CUST_000146,Alex,Davis,customer146@email.com,2025-01-10,San Antonio,CA,USA
+CUST_000147,David,Garcia,customer147@email.com,2025-05-03,Los Angeles,AZ,USA
+CUST_000148,Emma,Brown,customer148@email.com,2025-01-11,San Jose,CA,USA
+CUST_000149,Chris,Garcia,customer149@email.com,2025-08-22,San Diego,PA,USA
+CUST_000150,Mike,Davis,customer150@email.com,2025-05-20,Philadelphia,AZ,USA
+CUST_000151,Lisa,Jones,customer151@email.com,2024-11-04,Phoenix,TX,USA
+CUST_000152,John,Rodriguez,customer152@email.com,2025-05-31,Los Angeles,TX,USA
+CUST_000153,Chris,Davis,customer153@email.com,2024-11-25,Houston,CA,USA
+CUST_000154,Emma,Davis,customer154@email.com,2025-08-28,Los Angeles,AZ,USA
+CUST_000155,Sarah,Miller,customer155@email.com,2024-09-16,Houston,AZ,USA
+CUST_000156,Maria,Garcia,customer156@email.com,2025-01-06,Dallas,TX,USA
+CUST_000157,Lisa,Miller,customer157@email.com,2024-11-28,Philadelphia,PA,USA
+CUST_000158,Emma,Jones,customer158@email.com,2025-04-02,Phoenix,TX,USA
+CUST_000159,Jane,Brown,customer159@email.com,2025-03-28,Los Angeles,TX,USA
+CUST_000160,Mike,Brown,customer160@email.com,2025-05-18,San Diego,AZ,USA
+CUST_000161,Maria,Rodriguez,customer161@email.com,2024-11-04,Phoenix,CA,USA
+CUST_000162,Sarah,Jones,customer162@email.com,2025-05-12,Philadelphia,IL,USA
+CUST_000163,David,Smith,customer163@email.com,2024-09-08,Dallas,IL,USA
+CUST_000164,David,Smith,customer164@email.com,2025-08-09,Dallas,AZ,USA
+CUST_000165,Mike,Davis,customer165@email.com,2025-07-15,New York,CA,USA
+CUST_000166,David,Davis,customer166@email.com,2025-01-03,San Diego,PA,USA
+CUST_000167,Mike,Smith,customer167@email.com,2025-04-29,San Diego,CA,USA
+CUST_000168,Jane,Miller,customer168@email.com,2024-12-28,Los Angeles,CA,USA
+CUST_000169,John,Williams,customer169@email.com,2025-06-21,San Jose,AZ,USA
+CUST_000170,Jane,Brown,customer170@email.com,2025-07-07,Dallas,TX,USA
+CUST_000171,Maria,Martinez,customer171@email.com,2024-10-24,Houston,TX,USA
+CUST_000172,Chris,Davis,customer172@email.com,2025-01-22,Phoenix,CA,USA
+CUST_000173,Chris,Jones,customer173@email.com,2024-11-18,San Jose,NY,USA
+CUST_000174,Maria,Johnson,customer174@email.com,2025-05-22,Houston,AZ,USA
+CUST_000175,Jane,Williams,customer175@email.com,2025-05-06,Chicago,TX,USA
+CUST_000176,Jane,Williams,customer176@email.com,2025-09-04,San Antonio,CA,USA
+CUST_000177,Maria,Davis,customer177@email.com,2025-04-09,New York,TX,USA
+CUST_000178,David,Jones,customer178@email.com,2024-09-11,San Diego,CA,USA
+CUST_000179,Sarah,Jones,customer179@email.com,2024-10-20,San Jose,TX,USA
+CUST_000180,Chris,Johnson,customer180@email.com,2024-12-01,Houston,IL,USA
+CUST_000181,David,Williams,customer181@email.com,2025-07-31,New York,IL,USA
+CUST_000182,David,Martinez,customer182@email.com,2024-11-18,Phoenix,CA,USA
+CUST_000183,Jane,Davis,customer183@email.com,2024-09-18,Phoenix,TX,USA
+CUST_000184,David,Rodriguez,customer184@email.com,2024-12-03,San Diego,CA,USA
+CUST_000185,Jane,Martinez,customer185@email.com,2025-08-16,San Antonio,PA,USA
+CUST_000186,Maria,Jones,customer186@email.com,2025-08-23,Los Angeles,TX,USA
+CUST_000187,Maria,Martinez,customer187@email.com,2025-08-26,Phoenix,CA,USA
+CUST_000188,John,Williams,customer188@email.com,2025-01-08,Dallas,CA,USA
+CUST_000189,David,Williams,customer189@email.com,2024-11-10,San Antonio,CA,USA
+CUST_000190,Jane,Davis,customer190@email.com,2025-03-11,San Antonio,PA,USA
+CUST_000191,Lisa,Johnson,customer191@email.com,2025-06-15,Philadelphia,TX,USA
+CUST_000192,Emma,Jones,customer192@email.com,2024-10-01,San Antonio,TX,USA
+CUST_000193,John,Davis,customer193@email.com,2025-07-22,Philadelphia,AZ,USA
+CUST_000194,Lisa,Johnson,customer194@email.com,2025-02-11,Dallas,NY,USA
+CUST_000195,Alex,Davis,customer195@email.com,2025-02-06,New York,TX,USA
+CUST_000196,Alex,Garcia,customer196@email.com,2024-10-22,San Diego,CA,USA
+CUST_000197,John,Brown,customer197@email.com,2025-04-22,Dallas,IL,USA
+CUST_000198,David,Davis,customer198@email.com,2024-09-13,San Diego,CA,USA
+CUST_000199,John,Martinez,customer199@email.com,2025-05-06,Chicago,AZ,USA
+CUST_000200,Alex,Smith,customer200@email.com,2024-11-27,San Antonio,CA,USA
+CUST_000201,Sarah,Johnson,customer201@email.com,2025-01-12,Los Angeles,IL,USA
+CUST_000202,Emma,Jones,customer202@email.com,2024-12-19,Phoenix,TX,USA
+CUST_000203,Emma,Davis,customer203@email.com,2025-05-04,San Diego,TX,USA
+CUST_000204,Mike,Miller,customer204@email.com,2025-05-31,San Jose,TX,USA
+CUST_000205,Mike,Johnson,customer205@email.com,2025-04-17,San Antonio,PA,USA
+CUST_000206,Alex,Jones,customer206@email.com,2025-09-04,Phoenix,AZ,USA
+CUST_000207,Maria,Martinez,customer207@email.com,2024-10-03,San Diego,IL,USA
+CUST_000208,Emma,Rodriguez,customer208@email.com,2025-01-01,Philadelphia,PA,USA
+CUST_000209,Alex,Rodriguez,customer209@email.com,2025-02-24,San Diego,PA,USA
+CUST_000210,Sarah,Brown,customer210@email.com,2024-11-17,San Antonio,TX,USA
+CUST_000211,Chris,Smith,customer211@email.com,2025-03-27,San Diego,TX,USA
+CUST_000212,Chris,Williams,customer212@email.com,2024-12-26,New York,IL,USA
+CUST_000213,Alex,Martinez,customer213@email.com,2025-03-20,Los Angeles,CA,USA
+CUST_000214,Jane,Rodriguez,customer214@email.com,2025-01-15,New York,IL,USA
+CUST_000215,Chris,Williams,customer215@email.com,2025-07-29,San Diego,AZ,USA
+CUST_000216,Lisa,Martinez,customer216@email.com,2024-09-16,San Antonio,CA,USA
+CUST_000217,Lisa,Rodriguez,customer217@email.com,2025-02-23,Philadelphia,CA,USA
+CUST_000218,Alex,Smith,customer218@email.com,2024-10-24,Los Angeles,TX,USA
+CUST_000219,David,Brown,customer219@email.com,2025-07-21,San Antonio,CA,USA
+CUST_000220,Jane,Davis,customer220@email.com,2025-06-12,Phoenix,NY,USA
+CUST_000221,John,Garcia,customer221@email.com,2025-08-08,Phoenix,PA,USA
+CUST_000222,Lisa,Miller,customer222@email.com,2025-06-23,Houston,TX,USA
+CUST_000223,Chris,Martinez,customer223@email.com,2024-09-21,Chicago,IL,USA
+CUST_000224,Mike,Johnson,customer224@email.com,2024-10-28,San Antonio,CA,USA
+CUST_000225,Sarah,Davis,customer225@email.com,2024-11-11,Chicago,TX,USA
+CUST_000226,Emma,Jones,customer226@email.com,2025-01-13,Phoenix,NY,USA
+CUST_000227,Emma,Jones,customer227@email.com,2024-09-24,Dallas,IL,USA
+CUST_000228,Jane,Davis,customer228@email.com,2025-03-13,San Jose,AZ,USA
+CUST_000229,Chris,Jones,customer229@email.com,2025-01-15,Phoenix,TX,USA
+CUST_000230,Chris,Davis,customer230@email.com,2025-07-13,Houston,TX,USA
+CUST_000231,Maria,Garcia,customer231@email.com,2024-11-15,Phoenix,AZ,USA
+CUST_000232,John,Miller,customer232@email.com,2025-04-18,New York,CA,USA
+CUST_000233,John,Martinez,customer233@email.com,2024-12-25,Phoenix,TX,USA
+CUST_000234,Maria,Garcia,customer234@email.com,2025-05-16,Houston,CA,USA
+CUST_000235,David,Williams,customer235@email.com,2024-10-19,Los Angeles,NY,USA
+CUST_000236,David,Davis,customer236@email.com,2025-08-19,San Jose,PA,USA
+CUST_000237,Mike,Johnson,customer237@email.com,2025-04-07,Philadelphia,TX,USA
+CUST_000238,Mike,Brown,customer238@email.com,2025-06-30,Dallas,PA,USA
+CUST_000239,Alex,Rodriguez,customer239@email.com,2025-04-19,Chicago,AZ,USA
+CUST_000240,Emma,Jones,customer240@email.com,2025-03-16,Los Angeles,CA,USA
+CUST_000241,Jane,Williams,customer241@email.com,2025-05-13,San Antonio,TX,USA
+CUST_000242,Lisa,Johnson,customer242@email.com,2025-02-15,New York,AZ,USA
+CUST_000243,Alex,Johnson,customer243@email.com,2025-01-16,Philadelphia,AZ,USA
+CUST_000244,Maria,Miller,customer244@email.com,2024-10-14,Philadelphia,CA,USA
+CUST_000245,Sarah,Davis,customer245@email.com,2025-08-24,San Jose,TX,USA
+CUST_000246,Lisa,Martinez,customer246@email.com,2025-05-15,Los Angeles,CA,USA
+CUST_000247,David,Miller,customer247@email.com,2025-07-08,Chicago,NY,USA
+CUST_000248,John,Jones,customer248@email.com,2024-12-27,Los Angeles,CA,USA
+CUST_000249,Sarah,Rodriguez,customer249@email.com,2025-06-28,San Antonio,CA,USA
+CUST_000250,Lisa,Rodriguez,customer250@email.com,2025-02-03,San Jose,IL,USA
+CUST_000251,Chris,Johnson,customer251@email.com,2024-12-29,San Jose,TX,USA
+CUST_000252,David,Smith,customer252@email.com,2024-09-17,Philadelphia,TX,USA
+CUST_000253,Emma,Davis,customer253@email.com,2025-05-08,Philadelphia,CA,USA
+CUST_000254,Lisa,Rodriguez,customer254@email.com,2024-10-10,Philadelphia,NY,USA
+CUST_000255,Chris,Jones,customer255@email.com,2025-05-31,Los Angeles,CA,USA
+CUST_000256,Jane,Brown,customer256@email.com,2024-10-12,San Jose,NY,USA
+CUST_000257,John,Garcia,customer257@email.com,2025-05-04,Chicago,CA,USA
+CUST_000258,Sarah,Johnson,customer258@email.com,2024-11-26,Houston,CA,USA
+CUST_000259,Sarah,Brown,customer259@email.com,2025-03-21,Chicago,CA,USA
+CUST_000260,John,Jones,customer260@email.com,2025-06-23,Chicago,TX,USA
+CUST_000261,David,Williams,customer261@email.com,2025-07-11,New York,IL,USA
+CUST_000262,John,Garcia,customer262@email.com,2025-05-07,San Jose,PA,USA
+CUST_000263,John,Williams,customer263@email.com,2025-04-23,New York,IL,USA
+CUST_000264,Chris,Rodriguez,customer264@email.com,2025-07-09,Los Angeles,CA,USA
+CUST_000265,Emma,Garcia,customer265@email.com,2024-12-17,San Jose,CA,USA
+CUST_000266,Emma,Rodriguez,customer266@email.com,2025-05-15,San Jose,NY,USA
+CUST_000267,Alex,Jones,customer267@email.com,2025-01-14,New York,NY,USA
+CUST_000268,Emma,Miller,customer268@email.com,2025-01-30,Los Angeles,CA,USA
+CUST_000269,Emma,Johnson,customer269@email.com,2025-07-26,Philadelphia,CA,USA
+CUST_000270,Mike,Johnson,customer270@email.com,2025-07-03,Phoenix,CA,USA
+CUST_000271,Maria,Rodriguez,customer271@email.com,2024-09-06,Philadelphia,TX,USA
+CUST_000272,Maria,Rodriguez,customer272@email.com,2025-04-08,San Diego,TX,USA
+CUST_000273,Maria,Miller,customer273@email.com,2025-07-17,Los Angeles,TX,USA
+CUST_000274,Sarah,Miller,customer274@email.com,2025-01-17,Houston,TX,USA
+CUST_000275,Lisa,Davis,customer275@email.com,2025-02-13,San Antonio,CA,USA
+CUST_000276,Lisa,Miller,customer276@email.com,2025-03-29,Phoenix,PA,USA
+CUST_000277,Mike,Davis,customer277@email.com,2025-08-02,Los Angeles,CA,USA
+CUST_000278,Jane,Miller,customer278@email.com,2025-07-18,Philadelphia,IL,USA
+CUST_000279,Alex,Smith,customer279@email.com,2024-11-09,Dallas,TX,USA
+CUST_000280,Lisa,Johnson,customer280@email.com,2025-02-07,Philadelphia,TX,USA
+CUST_000281,John,Jones,customer281@email.com,2024-11-02,Phoenix,PA,USA
+CUST_000282,Jane,Martinez,customer282@email.com,2024-12-20,Houston,IL,USA
+CUST_000283,Emma,Brown,customer283@email.com,2025-07-12,Philadelphia,TX,USA
+CUST_000284,Lisa,Johnson,customer284@email.com,2025-04-16,San Jose,TX,USA
+CUST_000285,Chris,Rodriguez,customer285@email.com,2024-10-22,San Jose,TX,USA
+CUST_000286,John,Martinez,customer286@email.com,2024-10-04,Phoenix,NY,USA
+CUST_000287,Mike,Jones,customer287@email.com,2024-09-11,Phoenix,PA,USA
+CUST_000288,Lisa,Smith,customer288@email.com,2025-06-05,Chicago,CA,USA
+CUST_000289,Chris,Johnson,customer289@email.com,2025-06-25,New York,CA,USA
+CUST_000290,Alex,Brown,customer290@email.com,2025-02-25,San Antonio,CA,USA
+CUST_000291,Lisa,Williams,customer291@email.com,2025-02-28,Phoenix,PA,USA
+CUST_000292,Maria,Martinez,customer292@email.com,2025-07-24,New York,IL,USA
+CUST_000293,Mike,Martinez,customer293@email.com,2025-08-11,Los Angeles,AZ,USA
+CUST_000294,Emma,Miller,customer294@email.com,2024-12-31,San Jose,CA,USA
+CUST_000295,Chris,Jones,customer295@email.com,2025-05-18,Dallas,CA,USA
+CUST_000296,Lisa,Miller,customer296@email.com,2025-07-11,Phoenix,CA,USA
+CUST_000297,Emma,Rodriguez,customer297@email.com,2024-09-29,Phoenix,NY,USA
+CUST_000298,Sarah,Miller,customer298@email.com,2024-11-03,New York,NY,USA
+CUST_000299,Sarah,Jones,customer299@email.com,2025-05-20,Chicago,AZ,USA
+CUST_000300,David,Garcia,customer300@email.com,2025-07-06,New York,CA,USA
+CUST_000301,Chris,Williams,customer301@email.com,2025-07-01,San Antonio,TX,USA
+CUST_000302,Sarah,Rodriguez,customer302@email.com,2024-11-23,Philadelphia,CA,USA
+CUST_000303,Chris,Smith,customer303@email.com,2025-01-25,New York,CA,USA
+CUST_000304,Jane,Garcia,customer304@email.com,2024-11-15,San Antonio,CA,USA
+CUST_000305,Chris,Miller,customer305@email.com,2025-04-10,Los Angeles,TX,USA
+CUST_000306,John,Garcia,customer306@email.com,2025-06-10,San Jose,CA,USA
+CUST_000307,Lisa,Johnson,customer307@email.com,2025-01-25,Los Angeles,TX,USA
+CUST_000308,Chris,Martinez,customer308@email.com,2025-02-12,Dallas,CA,USA
+CUST_000309,Chris,Jones,customer309@email.com,2025-03-16,Houston,PA,USA
+CUST_000310,Mike,Johnson,customer310@email.com,2024-12-18,Los Angeles,TX,USA
+CUST_000311,Alex,Brown,customer311@email.com,2025-03-11,Philadelphia,IL,USA
+CUST_000312,Sarah,Johnson,customer312@email.com,2025-06-23,Phoenix,TX,USA
+CUST_000313,Mike,Martinez,customer313@email.com,2025-06-19,Los Angeles,IL,USA
+CUST_000314,Emma,Davis,customer314@email.com,2024-11-21,San Jose,CA,USA
+CUST_000315,Maria,Martinez,customer315@email.com,2025-03-24,Philadelphia,IL,USA
+CUST_000316,Emma,Johnson,customer316@email.com,2025-01-08,San Diego,AZ,USA
+CUST_000317,David,Martinez,customer317@email.com,2025-08-08,Philadelphia,TX,USA
+CUST_000318,Jane,Jones,customer318@email.com,2025-01-12,San Diego,NY,USA
+CUST_000319,John,Garcia,customer319@email.com,2025-04-12,Los Angeles,CA,USA
+CUST_000320,Maria,Martinez,customer320@email.com,2024-12-20,San Antonio,CA,USA
+CUST_000321,Maria,Rodriguez,customer321@email.com,2025-08-15,San Diego,CA,USA
+CUST_000322,Sarah,Garcia,customer322@email.com,2024-10-31,San Diego,TX,USA
+CUST_000323,Mike,Smith,customer323@email.com,2025-01-18,Los Angeles,PA,USA
+CUST_000324,Jane,Rodriguez,customer324@email.com,2024-10-10,Chicago,NY,USA
+CUST_000325,Sarah,Davis,customer325@email.com,2025-01-24,Dallas,TX,USA
+CUST_000326,Maria,Williams,customer326@email.com,2025-03-03,Philadelphia,AZ,USA
+CUST_000327,Chris,Miller,customer327@email.com,2025-03-16,San Jose,NY,USA
+CUST_000328,Lisa,Johnson,customer328@email.com,2025-03-21,Los Angeles,TX,USA
+CUST_000329,Chris,Jones,customer329@email.com,2025-04-29,San Jose,IL,USA
+CUST_000330,Lisa,Johnson,customer330@email.com,2024-11-11,Chicago,PA,USA
+CUST_000331,David,Miller,customer331@email.com,2025-07-01,San Jose,CA,USA
+CUST_000332,David,Rodriguez,customer332@email.com,2025-02-25,Philadelphia,IL,USA
+CUST_000333,Alex,Johnson,customer333@email.com,2024-10-10,San Antonio,TX,USA
+CUST_000334,Lisa,Smith,customer334@email.com,2025-03-04,Phoenix,IL,USA
+CUST_000335,Sarah,Garcia,customer335@email.com,2024-12-31,Houston,TX,USA
+CUST_000336,Mike,Williams,customer336@email.com,2025-07-28,Phoenix,CA,USA
+CUST_000337,Alex,Rodriguez,customer337@email.com,2024-12-10,New York,PA,USA
+CUST_000338,Maria,Williams,customer338@email.com,2024-11-04,San Antonio,IL,USA
+CUST_000339,Mike,Williams,customer339@email.com,2024-09-16,San Jose,IL,USA
+CUST_000340,Emma,Smith,customer340@email.com,2025-02-07,Philadelphia,TX,USA
+CUST_000341,Emma,Martinez,customer341@email.com,2025-04-13,San Diego,TX,USA
+CUST_000342,Alex,Brown,customer342@email.com,2025-03-31,San Diego,TX,USA
+CUST_000343,Lisa,Martinez,customer343@email.com,2025-01-23,San Diego,AZ,USA
+CUST_000344,Chris,Rodriguez,customer344@email.com,2024-12-09,San Antonio,IL,USA
+CUST_000345,Sarah,Martinez,customer345@email.com,2025-06-27,Phoenix,NY,USA
+CUST_000346,Emma,Garcia,customer346@email.com,2024-11-26,Los Angeles,TX,USA
+CUST_000347,Jane,Jones,customer347@email.com,2025-07-25,Chicago,AZ,USA
+CUST_000348,Emma,Rodriguez,customer348@email.com,2025-06-22,San Antonio,CA,USA
+CUST_000349,Sarah,Davis,customer349@email.com,2025-03-11,New York,TX,USA
+CUST_000350,John,Miller,customer350@email.com,2024-12-22,Philadelphia,TX,USA
+CUST_000351,Chris,Johnson,customer351@email.com,2025-02-26,Houston,NY,USA
+CUST_000352,Lisa,Johnson,customer352@email.com,2024-10-08,Philadelphia,IL,USA
+CUST_000353,Mike,Smith,customer353@email.com,2025-04-12,San Diego,IL,USA
+CUST_000354,Emma,Davis,customer354@email.com,2024-10-25,New York,CA,USA
+CUST_000355,John,Jones,customer355@email.com,2025-05-18,Chicago,TX,USA
+CUST_000356,Maria,Rodriguez,customer356@email.com,2025-02-01,Los Angeles,AZ,USA
+CUST_000357,Sarah,Jones,customer357@email.com,2025-07-05,New York,TX,USA
+CUST_000358,Chris,Martinez,customer358@email.com,2025-01-14,Los Angeles,CA,USA
+CUST_000359,Emma,Martinez,customer359@email.com,2024-12-05,New York,TX,USA
+CUST_000360,Maria,Brown,customer360@email.com,2025-06-24,Phoenix,TX,USA
+CUST_000361,John,Martinez,customer361@email.com,2025-03-09,Houston,CA,USA
+CUST_000362,Chris,Williams,customer362@email.com,2024-09-30,Los Angeles,TX,USA
+CUST_000363,Lisa,Johnson,customer363@email.com,2024-12-10,Dallas,TX,USA
+CUST_000364,Alex,Rodriguez,customer364@email.com,2025-08-26,San Antonio,CA,USA
+CUST_000365,John,Miller,customer365@email.com,2025-02-26,Phoenix,NY,USA
+CUST_000366,Lisa,Johnson,customer366@email.com,2025-03-13,Houston,CA,USA
+CUST_000367,Maria,Garcia,customer367@email.com,2025-06-29,New York,PA,USA
+CUST_000368,Alex,Garcia,customer368@email.com,2024-10-11,Chicago,CA,USA
+CUST_000369,Emma,Williams,customer369@email.com,2025-06-28,Los Angeles,CA,USA
+CUST_000370,John,Jones,customer370@email.com,2025-05-25,New York,TX,USA
+CUST_000371,John,Garcia,customer371@email.com,2025-03-31,Dallas,TX,USA
+CUST_000372,Alex,Davis,customer372@email.com,2025-04-29,New York,TX,USA
+CUST_000373,David,Garcia,customer373@email.com,2025-08-12,Philadelphia,AZ,USA
+CUST_000374,Jane,Garcia,customer374@email.com,2025-01-25,San Antonio,CA,USA
+CUST_000375,Chris,Garcia,customer375@email.com,2025-06-02,San Diego,CA,USA
+CUST_000376,Lisa,Rodriguez,customer376@email.com,2025-04-22,Los Angeles,TX,USA
+CUST_000377,Jane,Miller,customer377@email.com,2024-11-01,Chicago,TX,USA
+CUST_000378,David,Garcia,customer378@email.com,2025-07-15,Los Angeles,PA,USA
+CUST_000379,David,Jones,customer379@email.com,2025-01-20,San Jose,TX,USA
+CUST_000380,Mike,Davis,customer380@email.com,2025-03-10,San Diego,NY,USA
+CUST_000381,Lisa,Martinez,customer381@email.com,2025-01-26,Phoenix,NY,USA
+CUST_000382,Jane,Miller,customer382@email.com,2025-03-03,Dallas,IL,USA
+CUST_000383,John,Williams,customer383@email.com,2024-10-29,San Diego,NY,USA
+CUST_000384,Mike,Johnson,customer384@email.com,2025-05-08,Philadelphia,PA,USA
+CUST_000385,Chris,Martinez,customer385@email.com,2025-08-20,San Jose,IL,USA
+CUST_000386,Emma,Garcia,customer386@email.com,2025-02-27,San Diego,CA,USA
+CUST_000387,Maria,Williams,customer387@email.com,2024-12-08,Philadelphia,TX,USA
+CUST_000388,Lisa,Jones,customer388@email.com,2025-05-01,Los Angeles,NY,USA
+CUST_000389,Mike,Davis,customer389@email.com,2024-12-14,San Antonio,TX,USA
+CUST_000390,Jane,Jones,customer390@email.com,2025-04-25,San Diego,TX,USA
+CUST_000391,Maria,Jones,customer391@email.com,2024-09-15,San Diego,TX,USA
+CUST_000392,Jane,Williams,customer392@email.com,2025-07-30,San Diego,IL,USA
+CUST_000393,Emma,Johnson,customer393@email.com,2024-09-21,Philadelphia,PA,USA
+CUST_000394,Jane,Rodriguez,customer394@email.com,2024-12-02,Phoenix,AZ,USA
+CUST_000395,Mike,Williams,customer395@email.com,2025-03-04,Dallas,TX,USA
+CUST_000396,Jane,Brown,customer396@email.com,2025-06-26,Houston,CA,USA
+CUST_000397,John,Garcia,customer397@email.com,2024-11-26,San Jose,PA,USA
+CUST_000398,Emma,Rodriguez,customer398@email.com,2025-07-01,San Jose,CA,USA
+CUST_000399,Jane,Jones,customer399@email.com,2025-02-14,San Diego,TX,USA
+CUST_000400,Chris,Miller,customer400@email.com,2024-11-15,Los Angeles,IL,USA
+CUST_000401,Lisa,Johnson,customer401@email.com,2025-01-18,San Diego,TX,USA
+CUST_000402,Lisa,Williams,customer402@email.com,2024-11-27,San Jose,IL,USA
+CUST_000403,Mike,Miller,customer403@email.com,2024-12-22,New York,CA,USA
+CUST_000404,Alex,Williams,customer404@email.com,2025-04-03,Chicago,IL,USA
+CUST_000405,Lisa,Brown,customer405@email.com,2025-03-12,Dallas,AZ,USA
+CUST_000406,Jane,Jones,customer406@email.com,2025-05-28,Dallas,AZ,USA
+CUST_000407,Mike,Jones,customer407@email.com,2024-10-26,Dallas,CA,USA
+CUST_000408,Alex,Williams,customer408@email.com,2024-11-06,San Jose,IL,USA
+CUST_000409,Mike,Martinez,customer409@email.com,2024-10-31,Philadelphia,CA,USA
+CUST_000410,John,Smith,customer410@email.com,2025-07-26,New York,CA,USA
+CUST_000411,David,Brown,customer411@email.com,2024-11-17,San Antonio,CA,USA
+CUST_000412,John,Davis,customer412@email.com,2024-10-19,Dallas,AZ,USA
+CUST_000413,David,Davis,customer413@email.com,2025-05-03,San Antonio,AZ,USA
+CUST_000414,Emma,Johnson,customer414@email.com,2024-09-18,New York,IL,USA
+CUST_000415,Emma,Miller,customer415@email.com,2025-01-01,San Diego,TX,USA
+CUST_000416,Lisa,Martinez,customer416@email.com,2025-06-24,Philadelphia,PA,USA
+CUST_000417,Lisa,Miller,customer417@email.com,2025-07-01,Philadelphia,TX,USA
+CUST_000418,Alex,Johnson,customer418@email.com,2025-03-26,Houston,CA,USA
+CUST_000419,Jane,Jones,customer419@email.com,2025-01-18,Houston,IL,USA
+CUST_000420,Jane,Smith,customer420@email.com,2025-04-10,San Antonio,CA,USA
+CUST_000421,Chris,Brown,customer421@email.com,2025-06-16,Philadelphia,CA,USA
+CUST_000422,Lisa,Brown,customer422@email.com,2025-06-16,San Diego,TX,USA
+CUST_000423,Emma,Davis,customer423@email.com,2025-04-01,San Diego,NY,USA
+CUST_000424,Jane,Miller,customer424@email.com,2024-12-21,San Diego,TX,USA
+CUST_000425,Sarah,Martinez,customer425@email.com,2025-03-09,New York,NY,USA
+CUST_000426,David,Davis,customer426@email.com,2024-11-04,San Diego,AZ,USA
+CUST_000427,Alex,Smith,customer427@email.com,2025-07-12,San Antonio,IL,USA
+CUST_000428,David,Garcia,customer428@email.com,2025-02-11,Philadelphia,NY,USA
+CUST_000429,Chris,Smith,customer429@email.com,2024-11-18,Dallas,TX,USA
+CUST_000430,Lisa,Rodriguez,customer430@email.com,2025-04-11,Los Angeles,TX,USA
+CUST_000431,Alex,Davis,customer431@email.com,2024-11-28,Phoenix,CA,USA
+CUST_000432,Maria,Johnson,customer432@email.com,2025-07-02,Los Angeles,TX,USA
+CUST_000433,Lisa,Garcia,customer433@email.com,2024-11-24,Philadelphia,IL,USA
+CUST_000434,Sarah,Martinez,customer434@email.com,2024-12-19,San Antonio,TX,USA
+CUST_000435,John,Smith,customer435@email.com,2025-08-17,Chicago,PA,USA
+CUST_000436,Emma,Rodriguez,customer436@email.com,2025-01-15,Chicago,CA,USA
+CUST_000437,Alex,Williams,customer437@email.com,2025-03-22,San Jose,PA,USA
+CUST_000438,Mike,Miller,customer438@email.com,2024-10-25,Phoenix,CA,USA
+CUST_000439,Lisa,Rodriguez,customer439@email.com,2024-12-19,Dallas,CA,USA
+CUST_000440,Maria,Jones,customer440@email.com,2025-01-05,New York,PA,USA
+CUST_000441,Lisa,Johnson,customer441@email.com,2025-02-04,San Jose,AZ,USA
+CUST_000442,John,Martinez,customer442@email.com,2025-01-06,Phoenix,CA,USA
+CUST_000443,Maria,Brown,customer443@email.com,2025-08-10,San Jose,CA,USA
+CUST_000444,Mike,Rodriguez,customer444@email.com,2024-10-18,San Jose,TX,USA
+CUST_000445,Mike,Brown,customer445@email.com,2025-08-20,San Jose,CA,USA
+CUST_000446,Sarah,Smith,customer446@email.com,2025-01-23,Philadelphia,TX,USA
+CUST_000447,Mike,Miller,customer447@email.com,2024-09-17,Houston,TX,USA
+CUST_000448,Alex,Martinez,customer448@email.com,2025-01-07,New York,IL,USA
+CUST_000449,Alex,Brown,customer449@email.com,2024-11-22,Philadelphia,CA,USA
+CUST_000450,Alex,Miller,customer450@email.com,2025-03-29,Chicago,CA,USA
+CUST_000451,Alex,Garcia,customer451@email.com,2024-11-30,Philadelphia,AZ,USA
+CUST_000452,Maria,Davis,customer452@email.com,2025-05-30,Houston,AZ,USA
+CUST_000453,Alex,Jones,customer453@email.com,2025-05-13,Phoenix,AZ,USA
+CUST_000454,Sarah,Davis,customer454@email.com,2025-03-27,San Diego,PA,USA
+CUST_000455,Alex,Jones,customer455@email.com,2025-04-11,Los Angeles,CA,USA
+CUST_000456,Alex,Miller,customer456@email.com,2025-02-15,Philadelphia,IL,USA
+CUST_000457,David,Smith,customer457@email.com,2025-04-11,Los Angeles,PA,USA
+CUST_000458,Emma,Jones,customer458@email.com,2025-01-03,Houston,TX,USA
+CUST_000459,Alex,Jones,customer459@email.com,2024-11-22,Phoenix,IL,USA
+CUST_000460,Jane,Martinez,customer460@email.com,2024-11-09,Houston,TX,USA
+CUST_000461,John,Rodriguez,customer461@email.com,2025-05-13,Houston,NY,USA
+CUST_000462,Jane,Miller,customer462@email.com,2025-03-20,San Diego,CA,USA
+CUST_000463,Mike,Smith,customer463@email.com,2024-11-28,Chicago,TX,USA
+CUST_000464,Emma,Davis,customer464@email.com,2024-10-07,Houston,AZ,USA
+CUST_000465,Lisa,Jones,customer465@email.com,2024-10-10,New York,CA,USA
+CUST_000466,Maria,Brown,customer466@email.com,2024-12-06,New York,IL,USA
+CUST_000467,Chris,Williams,customer467@email.com,2025-08-18,San Antonio,CA,USA
+CUST_000468,Mike,Jones,customer468@email.com,2025-08-17,New York,AZ,USA
+CUST_000469,Maria,Martinez,customer469@email.com,2025-07-13,Philadelphia,AZ,USA
+CUST_000470,Emma,Rodriguez,customer470@email.com,2024-12-11,San Diego,IL,USA
+CUST_000471,Alex,Davis,customer471@email.com,2025-04-19,Houston,CA,USA
+CUST_000472,Lisa,Williams,customer472@email.com,2025-01-14,Phoenix,IL,USA
+CUST_000473,John,Garcia,customer473@email.com,2025-04-07,San Jose,TX,USA
+CUST_000474,Mike,Martinez,customer474@email.com,2024-10-13,San Antonio,TX,USA
+CUST_000475,Alex,Garcia,customer475@email.com,2025-07-23,San Antonio,CA,USA
+CUST_000476,Mike,Williams,customer476@email.com,2025-01-04,Philadelphia,TX,USA
+CUST_000477,John,Jones,customer477@email.com,2025-02-21,Houston,CA,USA
+CUST_000478,David,Garcia,customer478@email.com,2025-04-04,San Jose,CA,USA
+CUST_000479,John,Jones,customer479@email.com,2024-10-06,Philadelphia,TX,USA
+CUST_000480,John,Johnson,customer480@email.com,2025-01-10,Phoenix,IL,USA
+CUST_000481,Chris,Rodriguez,customer481@email.com,2024-09-10,Phoenix,CA,USA
+CUST_000482,David,Garcia,customer482@email.com,2024-10-26,Houston,TX,USA
+CUST_000483,Mike,Davis,customer483@email.com,2025-06-19,San Diego,CA,USA
+CUST_000484,Lisa,Miller,customer484@email.com,2024-09-11,Dallas,CA,USA
+CUST_000485,Alex,Brown,customer485@email.com,2025-05-02,San Jose,CA,USA
+CUST_000486,Alex,Davis,customer486@email.com,2024-12-09,Philadelphia,CA,USA
+CUST_000487,Maria,Johnson,customer487@email.com,2025-08-05,Dallas,TX,USA
+CUST_000488,Sarah,Martinez,customer488@email.com,2024-12-05,Chicago,IL,USA
+CUST_000489,Lisa,Rodriguez,customer489@email.com,2025-01-22,Los Angeles,TX,USA
+CUST_000490,Maria,Davis,customer490@email.com,2025-07-21,Dallas,CA,USA
+CUST_000491,John,Davis,customer491@email.com,2025-06-30,Dallas,TX,USA
+CUST_000492,Emma,Martinez,customer492@email.com,2025-08-07,Dallas,CA,USA
+CUST_000493,David,Smith,customer493@email.com,2025-02-15,Phoenix,NY,USA
+CUST_000494,Sarah,Martinez,customer494@email.com,2025-07-30,New York,TX,USA
+CUST_000495,Lisa,Johnson,customer495@email.com,2024-12-02,New York,CA,USA
+CUST_000496,Emma,Smith,customer496@email.com,2025-04-12,San Antonio,IL,USA
+CUST_000497,Mike,Miller,customer497@email.com,2025-02-26,San Antonio,CA,USA
+CUST_000498,Chris,Miller,customer498@email.com,2025-07-26,Dallas,IL,USA
+CUST_000499,Lisa,Johnson,customer499@email.com,2025-06-06,Dallas,TX,USA
+CUST_000500,Alex,Williams,customer500@email.com,2025-05-14,New York,NY,USA
+CUST_000501,David,Davis,customer501@email.com,2024-09-26,Dallas,TX,USA
+CUST_000502,Alex,Miller,customer502@email.com,2025-05-11,Houston,CA,USA
+CUST_000503,Lisa,Williams,customer503@email.com,2025-04-17,Houston,CA,USA
+CUST_000504,John,Miller,customer504@email.com,2024-10-26,New York,TX,USA
+CUST_000505,Sarah,Johnson,customer505@email.com,2025-07-16,San Jose,NY,USA
+CUST_000506,Emma,Martinez,customer506@email.com,2024-09-26,New York,TX,USA
+CUST_000507,John,Miller,customer507@email.com,2025-01-24,Houston,TX,USA
+CUST_000508,Sarah,Smith,customer508@email.com,2025-06-26,Dallas,AZ,USA
+CUST_000509,Sarah,Martinez,customer509@email.com,2025-03-26,San Jose,CA,USA
+CUST_000510,Lisa,Brown,customer510@email.com,2025-04-04,Chicago,TX,USA
+CUST_000511,Sarah,Miller,customer511@email.com,2025-04-05,Phoenix,NY,USA
+CUST_000512,Alex,Martinez,customer512@email.com,2025-06-08,San Antonio,TX,USA
+CUST_000513,Emma,Smith,customer513@email.com,2025-03-13,San Antonio,TX,USA
+CUST_000514,Lisa,Miller,customer514@email.com,2025-02-08,Chicago,AZ,USA
+CUST_000515,Chris,Williams,customer515@email.com,2024-12-04,San Diego,TX,USA
+CUST_000516,Sarah,Jones,customer516@email.com,2024-09-08,Chicago,CA,USA
+CUST_000517,John,Rodriguez,customer517@email.com,2025-02-06,San Antonio,TX,USA
+CUST_000518,Alex,Williams,customer518@email.com,2025-02-19,Houston,AZ,USA
+CUST_000519,Sarah,Garcia,customer519@email.com,2024-10-09,Los Angeles,CA,USA
+CUST_000520,Lisa,Johnson,customer520@email.com,2024-12-05,Houston,NY,USA
+CUST_000521,David,Miller,customer521@email.com,2024-09-26,San Jose,CA,USA
+CUST_000522,John,Johnson,customer522@email.com,2025-06-01,San Jose,TX,USA
+CUST_000523,Sarah,Davis,customer523@email.com,2025-05-22,Philadelphia,AZ,USA
+CUST_000524,John,Brown,customer524@email.com,2025-05-31,Los Angeles,CA,USA
+CUST_000525,Sarah,Martinez,customer525@email.com,2024-09-10,Houston,TX,USA
+CUST_000526,Sarah,Rodriguez,customer526@email.com,2025-03-25,Phoenix,TX,USA
+CUST_000527,Emma,Rodriguez,customer527@email.com,2024-10-08,Philadelphia,AZ,USA
+CUST_000528,David,Garcia,customer528@email.com,2024-12-17,San Diego,CA,USA
+CUST_000529,Jane,Davis,customer529@email.com,2025-03-26,Houston,PA,USA
+CUST_000530,Lisa,Miller,customer530@email.com,2025-08-13,San Jose,TX,USA
+CUST_000531,Mike,Smith,customer531@email.com,2025-04-25,Dallas,CA,USA
+CUST_000532,Maria,Miller,customer532@email.com,2025-04-07,Chicago,TX,USA
+CUST_000533,Lisa,Brown,customer533@email.com,2025-02-23,San Jose,TX,USA
+CUST_000534,Emma,Rodriguez,customer534@email.com,2024-10-05,Philadelphia,AZ,USA
+CUST_000535,Emma,Davis,customer535@email.com,2025-01-13,Chicago,PA,USA
+CUST_000536,Mike,Williams,customer536@email.com,2024-11-30,San Diego,IL,USA
+CUST_000537,Alex,Smith,customer537@email.com,2024-12-11,New York,CA,USA
+CUST_000538,John,Smith,customer538@email.com,2025-02-06,Chicago,TX,USA
+CUST_000539,Jane,Williams,customer539@email.com,2025-09-01,Houston,TX,USA
+CUST_000540,Emma,Garcia,customer540@email.com,2025-08-06,San Jose,CA,USA
+CUST_000541,Emma,Davis,customer541@email.com,2025-08-28,New York,TX,USA
+CUST_000542,Alex,Miller,customer542@email.com,2025-08-30,New York,TX,USA
+CUST_000543,David,Rodriguez,customer543@email.com,2025-04-12,New York,TX,USA
+CUST_000544,Chris,Williams,customer544@email.com,2025-07-13,Los Angeles,TX,USA
+CUST_000545,Mike,Brown,customer545@email.com,2025-05-30,San Jose,TX,USA
+CUST_000546,David,Garcia,customer546@email.com,2025-04-22,San Antonio,CA,USA
+CUST_000547,Lisa,Miller,customer547@email.com,2025-01-13,San Jose,TX,USA
+CUST_000548,Sarah,Jones,customer548@email.com,2024-09-20,Los Angeles,NY,USA
+CUST_000549,Jane,Miller,customer549@email.com,2025-02-23,San Antonio,TX,USA
+CUST_000550,Emma,Smith,customer550@email.com,2024-10-14,New York,IL,USA
+CUST_000551,Jane,Davis,customer551@email.com,2025-01-26,Philadelphia,CA,USA
+CUST_000552,Jane,Rodriguez,customer552@email.com,2025-08-15,Houston,TX,USA
+CUST_000553,Maria,Davis,customer553@email.com,2025-04-20,New York,CA,USA
+CUST_000554,David,Rodriguez,customer554@email.com,2024-11-21,New York,IL,USA
+CUST_000555,Lisa,Smith,customer555@email.com,2025-05-22,San Jose,IL,USA
+CUST_000556,Chris,Johnson,customer556@email.com,2025-04-05,Chicago,CA,USA
+CUST_000557,Sarah,Martinez,customer557@email.com,2025-02-18,Dallas,PA,USA
+CUST_000558,Chris,Williams,customer558@email.com,2024-09-18,Los Angeles,TX,USA
+CUST_000559,Lisa,Smith,customer559@email.com,2025-07-17,San Antonio,TX,USA
+CUST_000560,Jane,Garcia,customer560@email.com,2024-10-31,San Jose,CA,USA
+CUST_000561,Chris,Garcia,customer561@email.com,2025-08-21,Phoenix,CA,USA
+CUST_000562,Emma,Brown,customer562@email.com,2025-03-07,Dallas,TX,USA
+CUST_000563,Chris,Williams,customer563@email.com,2024-09-22,San Jose,TX,USA
+CUST_000564,Jane,Martinez,customer564@email.com,2025-04-07,Houston,CA,USA
+CUST_000565,Jane,Jones,customer565@email.com,2025-06-19,San Antonio,IL,USA
+CUST_000566,Chris,Garcia,customer566@email.com,2025-03-05,Los Angeles,CA,USA
+CUST_000567,John,Jones,customer567@email.com,2025-01-21,Philadelphia,AZ,USA
+CUST_000568,Jane,Williams,customer568@email.com,2025-07-23,Chicago,TX,USA
+CUST_000569,Emma,Rodriguez,customer569@email.com,2024-11-25,Dallas,TX,USA
+CUST_000570,Jane,Smith,customer570@email.com,2025-07-22,Philadelphia,TX,USA
+CUST_000571,Jane,Martinez,customer571@email.com,2024-11-03,Philadelphia,TX,USA
+CUST_000572,John,Jones,customer572@email.com,2025-02-06,San Antonio,CA,USA
+CUST_000573,Alex,Brown,customer573@email.com,2024-11-17,Dallas,IL,USA
+CUST_000574,Chris,Williams,customer574@email.com,2025-06-26,Phoenix,AZ,USA
+CUST_000575,David,Davis,customer575@email.com,2025-06-23,Los Angeles,IL,USA
+CUST_000576,Chris,Jones,customer576@email.com,2025-02-02,Phoenix,CA,USA
+CUST_000577,Jane,Garcia,customer577@email.com,2025-04-30,Houston,CA,USA
+CUST_000578,Maria,Martinez,customer578@email.com,2025-05-28,San Diego,CA,USA
+CUST_000579,Mike,Jones,customer579@email.com,2025-09-02,San Antonio,PA,USA
+CUST_000580,Maria,Miller,customer580@email.com,2025-03-21,San Diego,PA,USA
+CUST_000581,Chris,Martinez,customer581@email.com,2025-06-28,Phoenix,PA,USA
+CUST_000582,Maria,Brown,customer582@email.com,2025-01-03,Philadelphia,IL,USA
+CUST_000583,Chris,Garcia,customer583@email.com,2025-04-09,San Diego,CA,USA
+CUST_000584,Sarah,Garcia,customer584@email.com,2025-02-25,Phoenix,TX,USA
+CUST_000585,Lisa,Johnson,customer585@email.com,2024-11-21,Houston,CA,USA
+CUST_000586,Alex,Williams,customer586@email.com,2024-09-21,Dallas,NY,USA
+CUST_000587,Emma,Brown,customer587@email.com,2025-01-24,Phoenix,CA,USA
+CUST_000588,Chris,Davis,customer588@email.com,2025-06-26,Phoenix,TX,USA
+CUST_000589,David,Williams,customer589@email.com,2025-02-01,San Antonio,CA,USA
+CUST_000590,Emma,Martinez,customer590@email.com,2025-01-03,San Jose,TX,USA
+CUST_000591,Alex,Rodriguez,customer591@email.com,2024-09-16,San Antonio,TX,USA
+CUST_000592,John,Garcia,customer592@email.com,2024-09-11,Dallas,CA,USA
+CUST_000593,Jane,Johnson,customer593@email.com,2025-05-01,Philadelphia,IL,USA
+CUST_000594,Maria,Smith,customer594@email.com,2024-11-21,San Antonio,PA,USA
+CUST_000595,Chris,Johnson,customer595@email.com,2025-08-31,Los Angeles,AZ,USA
+CUST_000596,Sarah,Rodriguez,customer596@email.com,2024-12-14,Dallas,CA,USA
+CUST_000597,Maria,Brown,customer597@email.com,2025-01-20,Philadelphia,TX,USA
+CUST_000598,Emma,Martinez,customer598@email.com,2024-09-17,Dallas,IL,USA
+CUST_000599,Lisa,Smith,customer599@email.com,2025-01-01,Los Angeles,AZ,USA
+CUST_000600,Chris,Johnson,customer600@email.com,2025-07-08,Chicago,PA,USA
+CUST_000601,David,Garcia,customer601@email.com,2025-01-15,Houston,TX,USA
+CUST_000602,Emma,Garcia,customer602@email.com,2025-01-05,Los Angeles,CA,USA
+CUST_000603,Emma,Garcia,customer603@email.com,2025-08-02,Phoenix,NY,USA
+CUST_000604,Jane,Smith,customer604@email.com,2025-03-14,Los Angeles,IL,USA
+CUST_000605,Sarah,Rodriguez,customer605@email.com,2025-06-08,Dallas,IL,USA
+CUST_000606,Lisa,Rodriguez,customer606@email.com,2025-01-30,San Diego,TX,USA
+CUST_000607,Chris,Williams,customer607@email.com,2025-06-02,San Antonio,TX,USA
+CUST_000608,John,Martinez,customer608@email.com,2025-05-27,San Diego,CA,USA
+CUST_000609,Chris,Miller,customer609@email.com,2025-09-03,Houston,TX,USA
+CUST_000610,David,Johnson,customer610@email.com,2024-11-14,Los Angeles,TX,USA
+CUST_000611,Mike,Garcia,customer611@email.com,2025-03-23,Houston,CA,USA
+CUST_000612,Jane,Jones,customer612@email.com,2024-09-27,San Diego,TX,USA
+CUST_000613,Lisa,Martinez,customer613@email.com,2025-02-19,San Jose,TX,USA
+CUST_000614,Maria,Johnson,customer614@email.com,2025-03-11,Philadelphia,CA,USA
+CUST_000615,Maria,Williams,customer615@email.com,2024-09-26,Phoenix,CA,USA
+CUST_000616,Maria,Johnson,customer616@email.com,2024-09-26,Chicago,PA,USA
+CUST_000617,Jane,Brown,customer617@email.com,2025-04-02,Los Angeles,IL,USA
+CUST_000618,Lisa,Williams,customer618@email.com,2024-12-18,San Antonio,TX,USA
+CUST_000619,Maria,Williams,customer619@email.com,2024-11-15,San Antonio,TX,USA
+CUST_000620,Mike,Davis,customer620@email.com,2024-10-15,Dallas,IL,USA
+CUST_000621,Alex,Williams,customer621@email.com,2024-12-29,Phoenix,IL,USA
+CUST_000622,Mike,Garcia,customer622@email.com,2025-01-18,San Jose,NY,USA
+CUST_000623,Lisa,Smith,customer623@email.com,2024-12-31,Chicago,TX,USA
+CUST_000624,Chris,Rodriguez,customer624@email.com,2024-12-21,San Diego,TX,USA
+CUST_000625,Emma,Miller,customer625@email.com,2024-09-07,San Diego,CA,USA
+CUST_000626,Mike,Johnson,customer626@email.com,2024-11-20,New York,TX,USA
+CUST_000627,David,Smith,customer627@email.com,2025-04-18,Houston,TX,USA
+CUST_000628,David,Williams,customer628@email.com,2025-01-14,San Jose,CA,USA
+CUST_000629,Alex,Rodriguez,customer629@email.com,2025-07-10,San Jose,CA,USA
+CUST_000630,David,Rodriguez,customer630@email.com,2025-03-02,Dallas,NY,USA
+CUST_000631,Emma,Rodriguez,customer631@email.com,2025-05-17,San Antonio,CA,USA
+CUST_000632,Sarah,Jones,customer632@email.com,2025-08-20,San Diego,AZ,USA
+CUST_000633,Lisa,Johnson,customer633@email.com,2025-01-24,Los Angeles,TX,USA
+CUST_000634,Sarah,Martinez,customer634@email.com,2024-09-18,Philadelphia,CA,USA
+CUST_000635,Chris,Williams,customer635@email.com,2024-10-25,Chicago,TX,USA
+CUST_000636,Sarah,Smith,customer636@email.com,2024-11-18,Philadelphia,TX,USA
+CUST_000637,David,Martinez,customer637@email.com,2024-12-04,Chicago,PA,USA
+CUST_000638,David,Jones,customer638@email.com,2024-11-16,Phoenix,TX,USA
+CUST_000639,Jane,Williams,customer639@email.com,2025-02-07,New York,AZ,USA
+CUST_000640,Mike,Williams,customer640@email.com,2025-05-01,Chicago,PA,USA
+CUST_000641,Sarah,Miller,customer641@email.com,2024-12-29,Chicago,CA,USA
+CUST_000642,David,Miller,customer642@email.com,2025-02-25,San Diego,CA,USA
+CUST_000643,Jane,Miller,customer643@email.com,2024-12-16,Phoenix,PA,USA
+CUST_000644,Emma,Davis,customer644@email.com,2025-03-22,San Jose,NY,USA
+CUST_000645,Jane,Davis,customer645@email.com,2024-10-15,Philadelphia,CA,USA
+CUST_000646,Alex,Miller,customer646@email.com,2025-05-17,San Antonio,TX,USA
+CUST_000647,Emma,Jones,customer647@email.com,2025-03-24,Phoenix,PA,USA
+CUST_000648,Alex,Martinez,customer648@email.com,2025-07-01,San Jose,CA,USA
+CUST_000649,Lisa,Smith,customer649@email.com,2025-08-13,Los Angeles,CA,USA
+CUST_000650,John,Johnson,customer650@email.com,2025-06-17,San Diego,CA,USA
+CUST_000651,John,Miller,customer651@email.com,2025-05-25,Chicago,AZ,USA
+CUST_000652,Mike,Jones,customer652@email.com,2025-07-20,Philadelphia,AZ,USA
+CUST_000653,Jane,Garcia,customer653@email.com,2024-09-30,Chicago,NY,USA
+CUST_000654,Chris,Jones,customer654@email.com,2024-09-12,Houston,TX,USA
+CUST_000655,Jane,Johnson,customer655@email.com,2025-09-05,Houston,CA,USA
+CUST_000656,Jane,Williams,customer656@email.com,2024-11-06,Houston,TX,USA
+CUST_000657,Emma,Smith,customer657@email.com,2025-09-01,Philadelphia,CA,USA
+CUST_000658,Chris,Williams,customer658@email.com,2025-01-04,Los Angeles,TX,USA
+CUST_000659,Chris,Johnson,customer659@email.com,2025-07-15,Los Angeles,PA,USA
+CUST_000660,Lisa,Jones,customer660@email.com,2025-06-27,San Antonio,IL,USA
+CUST_000661,Mike,Johnson,customer661@email.com,2024-12-08,San Jose,NY,USA
+CUST_000662,Maria,Williams,customer662@email.com,2025-01-23,Philadelphia,TX,USA
+CUST_000663,Mike,Miller,customer663@email.com,2024-10-25,San Diego,TX,USA
+CUST_000664,Jane,Johnson,customer664@email.com,2025-06-26,Los Angeles,CA,USA
+CUST_000665,Chris,Garcia,customer665@email.com,2025-01-29,Philadelphia,IL,USA
+CUST_000666,Sarah,Jones,customer666@email.com,2024-10-10,Los Angeles,TX,USA
+CUST_000667,Alex,Martinez,customer667@email.com,2024-11-02,San Jose,AZ,USA
+CUST_000668,John,Jones,customer668@email.com,2025-05-23,Dallas,CA,USA
+CUST_000669,Alex,Brown,customer669@email.com,2025-02-17,Phoenix,NY,USA
+CUST_000670,Sarah,Davis,customer670@email.com,2025-02-20,Los Angeles,TX,USA
+CUST_000671,Emma,Martinez,customer671@email.com,2025-07-31,Dallas,NY,USA
+CUST_000672,Lisa,Garcia,customer672@email.com,2025-06-30,San Antonio,CA,USA
+CUST_000673,Chris,Garcia,customer673@email.com,2024-11-30,Chicago,CA,USA
+CUST_000674,Jane,Smith,customer674@email.com,2024-11-09,Los Angeles,NY,USA
+CUST_000675,David,Brown,customer675@email.com,2025-08-16,New York,TX,USA
+CUST_000676,Alex,Jones,customer676@email.com,2024-10-19,Dallas,TX,USA
+CUST_000677,Chris,Miller,customer677@email.com,2025-07-25,Dallas,TX,USA
+CUST_000678,Maria,Williams,customer678@email.com,2025-04-16,Los Angeles,AZ,USA
+CUST_000679,Jane,Rodriguez,customer679@email.com,2025-05-24,Chicago,TX,USA
+CUST_000680,Lisa,Miller,customer680@email.com,2024-11-09,Los Angeles,AZ,USA
+CUST_000681,Chris,Brown,customer681@email.com,2025-08-07,Houston,CA,USA
+CUST_000682,Chris,Johnson,customer682@email.com,2025-01-16,San Jose,CA,USA
+CUST_000683,John,Jones,customer683@email.com,2024-09-29,Chicago,CA,USA
+CUST_000684,John,Williams,customer684@email.com,2024-09-11,New York,IL,USA
+CUST_000685,Emma,Garcia,customer685@email.com,2024-12-12,Dallas,AZ,USA
+CUST_000686,Mike,Garcia,customer686@email.com,2025-07-03,Phoenix,CA,USA
+CUST_000687,John,Garcia,customer687@email.com,2025-01-29,Phoenix,TX,USA
+CUST_000688,Jane,Jones,customer688@email.com,2024-09-06,San Jose,CA,USA
+CUST_000689,Emma,Davis,customer689@email.com,2024-12-18,Philadelphia,NY,USA
+CUST_000690,Emma,Martinez,customer690@email.com,2025-06-12,Philadelphia,IL,USA
+CUST_000691,David,Johnson,customer691@email.com,2024-11-16,Los Angeles,TX,USA
+CUST_000692,Alex,Smith,customer692@email.com,2025-08-14,New York,TX,USA
+CUST_000693,John,Davis,customer693@email.com,2025-03-03,San Antonio,IL,USA
+CUST_000694,Mike,Smith,customer694@email.com,2024-11-26,San Antonio,TX,USA
+CUST_000695,Lisa,Brown,customer695@email.com,2025-02-04,Philadelphia,AZ,USA
+CUST_000696,Jane,Martinez,customer696@email.com,2025-02-27,Los Angeles,TX,USA
+CUST_000697,John,Williams,customer697@email.com,2025-05-14,Dallas,NY,USA
+CUST_000698,Chris,Johnson,customer698@email.com,2025-01-10,Phoenix,AZ,USA
+CUST_000699,Lisa,Johnson,customer699@email.com,2024-11-26,San Diego,NY,USA
+CUST_000700,Lisa,Brown,customer700@email.com,2025-04-09,San Jose,AZ,USA
+CUST_000701,Maria,Brown,customer701@email.com,2025-01-11,Philadelphia,CA,USA
+CUST_000702,Emma,Brown,customer702@email.com,2024-11-30,Houston,IL,USA
+CUST_000703,John,Miller,customer703@email.com,2025-08-24,Houston,TX,USA
+CUST_000704,Lisa,Smith,customer704@email.com,2025-03-18,New York,TX,USA
+CUST_000705,David,Johnson,customer705@email.com,2025-05-23,Dallas,TX,USA
+CUST_000706,Chris,Davis,customer706@email.com,2025-08-06,Chicago,AZ,USA
+CUST_000707,Jane,Smith,customer707@email.com,2025-05-10,Dallas,TX,USA
+CUST_000708,Lisa,Davis,customer708@email.com,2025-07-24,San Jose,CA,USA
+CUST_000709,Alex,Williams,customer709@email.com,2024-10-14,San Antonio,CA,USA
+CUST_000710,Maria,Martinez,customer710@email.com,2025-08-05,San Antonio,IL,USA
+CUST_000711,Sarah,Jones,customer711@email.com,2025-04-25,Philadelphia,TX,USA
+CUST_000712,Lisa,Garcia,customer712@email.com,2025-01-17,Phoenix,TX,USA
+CUST_000713,Jane,Brown,customer713@email.com,2025-06-28,San Jose,CA,USA
+CUST_000714,Mike,Johnson,customer714@email.com,2025-06-13,San Diego,CA,USA
+CUST_000715,Lisa,Miller,customer715@email.com,2025-07-06,Dallas,PA,USA
+CUST_000716,Sarah,Davis,customer716@email.com,2025-04-01,San Diego,AZ,USA
+CUST_000717,Jane,Johnson,customer717@email.com,2025-06-17,Phoenix,CA,USA
+CUST_000718,John,Brown,customer718@email.com,2025-03-22,Chicago,CA,USA
+CUST_000719,Sarah,Garcia,customer719@email.com,2025-02-15,Dallas,NY,USA
+CUST_000720,David,Jones,customer720@email.com,2025-06-08,New York,TX,USA
+CUST_000721,Emma,Rodriguez,customer721@email.com,2024-11-28,Houston,CA,USA
+CUST_000722,Emma,Johnson,customer722@email.com,2025-06-26,Los Angeles,NY,USA
+CUST_000723,John,Brown,customer723@email.com,2025-07-01,Houston,TX,USA
+CUST_000724,Lisa,Johnson,customer724@email.com,2024-11-11,San Jose,AZ,USA
+CUST_000725,Jane,Smith,customer725@email.com,2025-08-03,Houston,CA,USA
+CUST_000726,Mike,Johnson,customer726@email.com,2025-03-20,Los Angeles,NY,USA
+CUST_000727,Emma,Smith,customer727@email.com,2025-06-11,San Jose,TX,USA
+CUST_000728,Chris,Davis,customer728@email.com,2025-08-21,San Antonio,TX,USA
+CUST_000729,Mike,Garcia,customer729@email.com,2025-05-19,Chicago,AZ,USA
+CUST_000730,David,Davis,customer730@email.com,2025-06-21,New York,CA,USA
+CUST_000731,Maria,Martinez,customer731@email.com,2025-05-03,Phoenix,CA,USA
+CUST_000732,Chris,Rodriguez,customer732@email.com,2025-01-03,New York,CA,USA
+CUST_000733,David,Miller,customer733@email.com,2025-06-27,San Antonio,TX,USA
+CUST_000734,Alex,Brown,customer734@email.com,2024-10-18,Dallas,NY,USA
+CUST_000735,Chris,Garcia,customer735@email.com,2025-01-03,Dallas,CA,USA
+CUST_000736,Lisa,Martinez,customer736@email.com,2024-12-22,Philadelphia,TX,USA
+CUST_000737,David,Williams,customer737@email.com,2025-08-23,Philadelphia,CA,USA
+CUST_000738,Sarah,Smith,customer738@email.com,2025-04-15,New York,CA,USA
+CUST_000739,Alex,Garcia,customer739@email.com,2024-11-10,Houston,IL,USA
+CUST_000740,Jane,Brown,customer740@email.com,2024-10-04,Houston,AZ,USA
+CUST_000741,Alex,Smith,customer741@email.com,2025-05-16,San Jose,TX,USA
+CUST_000742,Lisa,Williams,customer742@email.com,2025-06-07,Houston,CA,USA
+CUST_000743,Lisa,Garcia,customer743@email.com,2024-11-07,New York,PA,USA
+CUST_000744,Maria,Martinez,customer744@email.com,2025-06-25,San Jose,TX,USA
+CUST_000745,Emma,Rodriguez,customer745@email.com,2025-03-31,Chicago,CA,USA
+CUST_000746,John,Johnson,customer746@email.com,2025-08-08,Houston,CA,USA
+CUST_000747,Sarah,Smith,customer747@email.com,2024-12-10,San Diego,NY,USA
+CUST_000748,Lisa,Martinez,customer748@email.com,2025-05-25,Chicago,PA,USA
+CUST_000749,Mike,Garcia,customer749@email.com,2025-08-06,New York,IL,USA
+CUST_000750,Maria,Williams,customer750@email.com,2025-07-11,Dallas,PA,USA
+CUST_000751,Jane,Garcia,customer751@email.com,2024-09-10,San Antonio,CA,USA
+CUST_000752,Jane,Garcia,customer752@email.com,2025-04-04,Philadelphia,IL,USA
+CUST_000753,Mike,Miller,customer753@email.com,2024-10-13,San Diego,PA,USA
+CUST_000754,Mike,Rodriguez,customer754@email.com,2024-09-15,San Jose,PA,USA
+CUST_000755,Sarah,Martinez,customer755@email.com,2025-06-08,San Antonio,AZ,USA
+CUST_000756,David,Williams,customer756@email.com,2025-06-07,New York,CA,USA
+CUST_000757,Chris,Martinez,customer757@email.com,2025-08-20,Chicago,CA,USA
+CUST_000758,Lisa,Martinez,customer758@email.com,2025-05-15,San Jose,CA,USA
+CUST_000759,Emma,Williams,customer759@email.com,2025-03-20,Los Angeles,TX,USA
+CUST_000760,Lisa,Garcia,customer760@email.com,2025-06-12,Los Angeles,PA,USA
+CUST_000761,Emma,Smith,customer761@email.com,2025-04-23,Houston,TX,USA
+CUST_000762,Jane,Garcia,customer762@email.com,2025-04-27,Los Angeles,NY,USA
+CUST_000763,John,Miller,customer763@email.com,2025-01-24,San Antonio,IL,USA
+CUST_000764,Chris,Davis,customer764@email.com,2025-02-24,Philadelphia,TX,USA
+CUST_000765,Chris,Johnson,customer765@email.com,2025-01-03,San Jose,TX,USA
+CUST_000766,Mike,Davis,customer766@email.com,2025-07-30,New York,AZ,USA
+CUST_000767,John,Garcia,customer767@email.com,2025-04-25,Los Angeles,CA,USA
+CUST_000768,Lisa,Williams,customer768@email.com,2025-02-25,Chicago,CA,USA
+CUST_000769,Alex,Johnson,customer769@email.com,2025-03-16,San Jose,CA,USA
+CUST_000770,Emma,Smith,customer770@email.com,2025-01-28,Chicago,CA,USA
+CUST_000771,Chris,Williams,customer771@email.com,2025-08-09,Los Angeles,PA,USA
+CUST_000772,Sarah,Brown,customer772@email.com,2025-02-08,Dallas,TX,USA
+CUST_000773,David,Jones,customer773@email.com,2025-04-06,Houston,CA,USA
+CUST_000774,John,Miller,customer774@email.com,2024-11-17,Dallas,CA,USA
+CUST_000775,Mike,Smith,customer775@email.com,2025-03-05,New York,TX,USA
+CUST_000776,Jane,Jones,customer776@email.com,2024-10-02,San Jose,CA,USA
+CUST_000777,Sarah,Johnson,customer777@email.com,2025-08-23,Houston,IL,USA
+CUST_000778,David,Johnson,customer778@email.com,2025-01-06,Los Angeles,AZ,USA
+CUST_000779,Chris,Davis,customer779@email.com,2024-12-29,Phoenix,CA,USA
+CUST_000780,Alex,Miller,customer780@email.com,2025-06-03,Philadelphia,TX,USA
+CUST_000781,Lisa,Williams,customer781@email.com,2025-01-20,New York,AZ,USA
+CUST_000782,Emma,Davis,customer782@email.com,2025-04-24,Houston,AZ,USA
+CUST_000783,Maria,Smith,customer783@email.com,2025-06-20,Los Angeles,CA,USA
+CUST_000784,Lisa,Rodriguez,customer784@email.com,2025-02-06,San Jose,TX,USA
+CUST_000785,Alex,Smith,customer785@email.com,2025-02-19,Dallas,TX,USA
+CUST_000786,Alex,Davis,customer786@email.com,2024-11-16,Houston,CA,USA
+CUST_000787,David,Johnson,customer787@email.com,2025-02-15,New York,TX,USA
+CUST_000788,Maria,Rodriguez,customer788@email.com,2024-11-17,San Jose,IL,USA
+CUST_000789,Jane,Davis,customer789@email.com,2025-06-09,Chicago,TX,USA
+CUST_000790,Sarah,Williams,customer790@email.com,2025-08-15,San Antonio,CA,USA
+CUST_000791,Chris,Brown,customer791@email.com,2024-10-19,Chicago,CA,USA
+CUST_000792,David,Garcia,customer792@email.com,2025-08-02,Los Angeles,TX,USA
+CUST_000793,Alex,Miller,customer793@email.com,2024-11-27,Philadelphia,AZ,USA
+CUST_000794,Alex,Davis,customer794@email.com,2025-08-30,San Jose,CA,USA
+CUST_000795,Alex,Miller,customer795@email.com,2025-07-10,San Antonio,IL,USA
+CUST_000796,Mike,Martinez,customer796@email.com,2024-11-08,San Jose,CA,USA
+CUST_000797,Jane,Martinez,customer797@email.com,2025-07-16,Phoenix,TX,USA
+CUST_000798,Lisa,Miller,customer798@email.com,2025-04-23,San Antonio,CA,USA
+CUST_000799,Maria,Martinez,customer799@email.com,2025-01-06,New York,IL,USA
+CUST_000800,David,Miller,customer800@email.com,2025-06-24,San Jose,CA,USA
+CUST_000801,Chris,Smith,customer801@email.com,2025-02-15,Philadelphia,TX,USA
+CUST_000802,John,Davis,customer802@email.com,2025-04-21,Philadelphia,NY,USA
+CUST_000803,Lisa,Jones,customer803@email.com,2025-03-30,Phoenix,CA,USA
+CUST_000804,Jane,Brown,customer804@email.com,2025-06-29,Phoenix,CA,USA
+CUST_000805,Lisa,Jones,customer805@email.com,2025-02-04,San Jose,CA,USA
+CUST_000806,Sarah,Davis,customer806@email.com,2025-05-20,San Antonio,CA,USA
+CUST_000807,Alex,Garcia,customer807@email.com,2025-08-08,Dallas,IL,USA
+CUST_000808,Jane,Jones,customer808@email.com,2024-09-07,Dallas,TX,USA
+CUST_000809,Mike,Rodriguez,customer809@email.com,2024-11-18,New York,IL,USA
+CUST_000810,Sarah,Brown,customer810@email.com,2025-08-07,Houston,NY,USA
+CUST_000811,Emma,Smith,customer811@email.com,2025-03-05,Houston,AZ,USA
+CUST_000812,Lisa,Davis,customer812@email.com,2024-12-21,San Antonio,CA,USA
+CUST_000813,John,Brown,customer813@email.com,2025-02-27,San Diego,CA,USA
+CUST_000814,Emma,Williams,customer814@email.com,2025-01-06,San Jose,TX,USA
+CUST_000815,Lisa,Garcia,customer815@email.com,2025-06-14,Phoenix,CA,USA
+CUST_000816,David,Smith,customer816@email.com,2025-02-20,New York,IL,USA
+CUST_000817,Maria,Brown,customer817@email.com,2025-05-15,Houston,TX,USA
+CUST_000818,David,Miller,customer818@email.com,2024-12-17,New York,NY,USA
+CUST_000819,Emma,Williams,customer819@email.com,2024-10-09,Chicago,CA,USA
+CUST_000820,John,Brown,customer820@email.com,2025-04-29,San Jose,AZ,USA
+CUST_000821,David,Miller,customer821@email.com,2025-02-25,Philadelphia,CA,USA
+CUST_000822,David,Brown,customer822@email.com,2025-01-10,Phoenix,TX,USA
+CUST_000823,Maria,Miller,customer823@email.com,2024-11-10,Los Angeles,NY,USA
+CUST_000824,Alex,Garcia,customer824@email.com,2024-11-22,San Jose,CA,USA
+CUST_000825,David,Jones,customer825@email.com,2024-09-20,Los Angeles,CA,USA
+CUST_000826,Jane,Garcia,customer826@email.com,2025-04-17,Philadelphia,AZ,USA
+CUST_000827,David,Jones,customer827@email.com,2025-06-01,Chicago,TX,USA
+CUST_000828,Sarah,Smith,customer828@email.com,2024-11-02,San Antonio,PA,USA
+CUST_000829,Mike,Smith,customer829@email.com,2024-10-05,San Diego,AZ,USA
+CUST_000830,David,Miller,customer830@email.com,2025-02-10,San Antonio,NY,USA
+CUST_000831,Maria,Martinez,customer831@email.com,2025-05-31,Philadelphia,TX,USA
+CUST_000832,Alex,Davis,customer832@email.com,2024-09-27,Philadelphia,TX,USA
+CUST_000833,David,Williams,customer833@email.com,2024-10-04,Dallas,IL,USA
+CUST_000834,David,Johnson,customer834@email.com,2025-01-07,Chicago,AZ,USA
+CUST_000835,Alex,Williams,customer835@email.com,2024-09-22,Philadelphia,CA,USA
+CUST_000836,Sarah,Garcia,customer836@email.com,2025-05-14,Phoenix,TX,USA
+CUST_000837,Lisa,Garcia,customer837@email.com,2025-04-25,San Jose,AZ,USA
+CUST_000838,Emma,Johnson,customer838@email.com,2025-01-08,New York,CA,USA
+CUST_000839,Maria,Martinez,customer839@email.com,2025-07-31,San Diego,TX,USA
+CUST_000840,Alex,Johnson,customer840@email.com,2024-09-22,San Antonio,TX,USA
+CUST_000841,David,Miller,customer841@email.com,2025-08-09,Chicago,IL,USA
+CUST_000842,Sarah,Garcia,customer842@email.com,2025-02-08,San Jose,CA,USA
+CUST_000843,Mike,Garcia,customer843@email.com,2025-06-05,Los Angeles,CA,USA
+CUST_000844,Lisa,Williams,customer844@email.com,2025-03-29,New York,NY,USA
+CUST_000845,Emma,Jones,customer845@email.com,2025-05-21,Chicago,CA,USA
+CUST_000846,Mike,Davis,customer846@email.com,2025-07-22,Chicago,CA,USA
+CUST_000847,Chris,Miller,customer847@email.com,2025-02-11,San Antonio,CA,USA
+CUST_000848,Chris,Smith,customer848@email.com,2025-08-17,Dallas,TX,USA
+CUST_000849,Lisa,Smith,customer849@email.com,2025-03-25,Dallas,TX,USA
+CUST_000850,John,Smith,customer850@email.com,2024-10-20,Houston,TX,USA
+CUST_000851,Lisa,Jones,customer851@email.com,2025-07-01,Los Angeles,TX,USA
+CUST_000852,Alex,Martinez,customer852@email.com,2025-04-02,Chicago,CA,USA
+CUST_000853,John,Jones,customer853@email.com,2025-04-10,San Diego,TX,USA
+CUST_000854,Maria,Rodriguez,customer854@email.com,2025-03-17,San Antonio,IL,USA
+CUST_000855,Lisa,Davis,customer855@email.com,2025-03-06,Houston,IL,USA
+CUST_000856,Chris,Smith,customer856@email.com,2025-05-12,Houston,IL,USA
+CUST_000857,Sarah,Smith,customer857@email.com,2024-11-08,Dallas,IL,USA
+CUST_000858,Jane,Garcia,customer858@email.com,2024-09-06,New York,TX,USA
+CUST_000859,David,Rodriguez,customer859@email.com,2024-10-21,New York,CA,USA
+CUST_000860,John,Johnson,customer860@email.com,2024-10-06,New York,NY,USA
+CUST_000861,Jane,Miller,customer861@email.com,2025-01-21,San Antonio,CA,USA
+CUST_000862,Alex,Jones,customer862@email.com,2025-01-06,Chicago,TX,USA
+CUST_000863,John,Jones,customer863@email.com,2025-02-02,Los Angeles,TX,USA
+CUST_000864,David,Martinez,customer864@email.com,2024-10-30,Chicago,TX,USA
+CUST_000865,Jane,Rodriguez,customer865@email.com,2024-10-24,Los Angeles,AZ,USA
+CUST_000866,Jane,Johnson,customer866@email.com,2024-12-25,Houston,CA,USA
+CUST_000867,Sarah,Jones,customer867@email.com,2024-12-12,Houston,PA,USA
+CUST_000868,Chris,Jones,customer868@email.com,2025-06-15,New York,TX,USA
+CUST_000869,Emma,Brown,customer869@email.com,2024-09-18,San Diego,PA,USA
+CUST_000870,Sarah,Smith,customer870@email.com,2025-08-30,Los Angeles,CA,USA
+CUST_000871,Maria,Davis,customer871@email.com,2025-06-21,Los Angeles,TX,USA
+CUST_000872,Jane,Johnson,customer872@email.com,2025-04-27,Houston,CA,USA
+CUST_000873,David,Jones,customer873@email.com,2025-01-11,New York,CA,USA
+CUST_000874,Mike,Smith,customer874@email.com,2025-04-10,Philadelphia,PA,USA
+CUST_000875,Chris,Johnson,customer875@email.com,2025-07-19,New York,NY,USA
+CUST_000876,Mike,Williams,customer876@email.com,2025-03-21,Philadelphia,CA,USA
+CUST_000877,Maria,Jones,customer877@email.com,2025-07-20,Philadelphia,PA,USA
+CUST_000878,Mike,Johnson,customer878@email.com,2025-02-12,San Antonio,CA,USA
+CUST_000879,David,Miller,customer879@email.com,2024-09-17,San Diego,TX,USA
+CUST_000880,Mike,Johnson,customer880@email.com,2025-06-30,New York,IL,USA
+CUST_000881,Jane,Miller,customer881@email.com,2024-11-07,San Diego,CA,USA
+CUST_000882,Emma,Williams,customer882@email.com,2024-10-28,San Antonio,PA,USA
+CUST_000883,Maria,Smith,customer883@email.com,2024-09-20,Chicago,CA,USA
+CUST_000884,Emma,Johnson,customer884@email.com,2025-02-07,San Diego,NY,USA
+CUST_000885,Jane,Jones,customer885@email.com,2024-10-05,Philadelphia,NY,USA
+CUST_000886,Alex,Martinez,customer886@email.com,2024-11-20,Houston,PA,USA
+CUST_000887,Alex,Rodriguez,customer887@email.com,2024-09-18,San Jose,CA,USA
+CUST_000888,Chris,Brown,customer888@email.com,2025-01-02,Philadelphia,TX,USA
+CUST_000889,Mike,Rodriguez,customer889@email.com,2024-10-27,New York,NY,USA
+CUST_000890,Mike,Rodriguez,customer890@email.com,2025-01-08,San Diego,IL,USA
+CUST_000891,Jane,Davis,customer891@email.com,2025-03-25,Houston,PA,USA
+CUST_000892,David,Smith,customer892@email.com,2024-12-20,Houston,TX,USA
+CUST_000893,Chris,Miller,customer893@email.com,2025-05-08,Los Angeles,CA,USA
+CUST_000894,Emma,Martinez,customer894@email.com,2025-01-19,Los Angeles,CA,USA
+CUST_000895,Emma,Garcia,customer895@email.com,2025-07-07,San Diego,NY,USA
+CUST_000896,Jane,Miller,customer896@email.com,2025-02-06,New York,TX,USA
+CUST_000897,Alex,Smith,customer897@email.com,2025-07-21,San Jose,CA,USA
+CUST_000898,David,Rodriguez,customer898@email.com,2024-11-22,Houston,CA,USA
+CUST_000899,Lisa,Garcia,customer899@email.com,2025-08-09,Houston,CA,USA
+CUST_000900,Lisa,Rodriguez,customer900@email.com,2024-10-23,San Jose,CA,USA
+CUST_000901,Lisa,Davis,customer901@email.com,2025-07-09,Los Angeles,TX,USA
+CUST_000902,John,Garcia,customer902@email.com,2025-03-08,Phoenix,TX,USA
+CUST_000903,Alex,Garcia,customer903@email.com,2024-09-11,Los Angeles,NY,USA
+CUST_000904,Mike,Davis,customer904@email.com,2025-06-26,San Antonio,CA,USA
+CUST_000905,David,Martinez,customer905@email.com,2025-05-28,Houston,CA,USA
+CUST_000906,Chris,Brown,customer906@email.com,2025-01-14,Houston,PA,USA
+CUST_000907,Jane,Miller,customer907@email.com,2025-08-13,San Jose,CA,USA
+CUST_000908,Emma,Davis,customer908@email.com,2024-10-03,San Jose,TX,USA
+CUST_000909,Mike,Davis,customer909@email.com,2025-09-03,Dallas,NY,USA
+CUST_000910,Alex,Miller,customer910@email.com,2024-11-10,San Diego,TX,USA
+CUST_000911,Mike,Martinez,customer911@email.com,2025-06-09,Chicago,CA,USA
+CUST_000912,Chris,Martinez,customer912@email.com,2024-10-30,Philadelphia,TX,USA
+CUST_000913,Chris,Miller,customer913@email.com,2024-10-29,Houston,AZ,USA
+CUST_000914,Chris,Garcia,customer914@email.com,2025-04-08,San Diego,IL,USA
+CUST_000915,Mike,Miller,customer915@email.com,2024-11-01,Dallas,AZ,USA
+CUST_000916,Alex,Garcia,customer916@email.com,2024-09-06,Dallas,TX,USA
+CUST_000917,Sarah,Brown,customer917@email.com,2024-10-21,Phoenix,PA,USA
+CUST_000918,Mike,Williams,customer918@email.com,2024-12-22,Dallas,PA,USA
+CUST_000919,Jane,Garcia,customer919@email.com,2024-11-22,San Diego,CA,USA
+CUST_000920,Maria,Miller,customer920@email.com,2024-09-25,Dallas,AZ,USA
+CUST_000921,Chris,Smith,customer921@email.com,2024-12-12,Los Angeles,NY,USA
+CUST_000922,Chris,Williams,customer922@email.com,2025-08-09,New York,TX,USA
+CUST_000923,David,Williams,customer923@email.com,2025-04-12,Phoenix,IL,USA
+CUST_000924,John,Jones,customer924@email.com,2025-05-24,Dallas,NY,USA
+CUST_000925,Lisa,Davis,customer925@email.com,2025-07-15,San Jose,TX,USA
+CUST_000926,Sarah,Rodriguez,customer926@email.com,2025-02-18,Houston,TX,USA
+CUST_000927,David,Smith,customer927@email.com,2025-02-22,San Antonio,TX,USA
+CUST_000928,Lisa,Rodriguez,customer928@email.com,2025-08-09,New York,AZ,USA
+CUST_000929,Sarah,Martinez,customer929@email.com,2025-01-22,Houston,PA,USA
+CUST_000930,Maria,Rodriguez,customer930@email.com,2024-11-01,Houston,TX,USA
+CUST_000931,David,Davis,customer931@email.com,2025-06-07,Los Angeles,IL,USA
+CUST_000932,Mike,Rodriguez,customer932@email.com,2025-07-06,San Antonio,NY,USA
+CUST_000933,Chris,Jones,customer933@email.com,2024-11-25,Phoenix,IL,USA
+CUST_000934,Mike,Martinez,customer934@email.com,2025-04-28,New York,PA,USA
+CUST_000935,Emma,Williams,customer935@email.com,2025-08-16,Chicago,PA,USA
+CUST_000936,Maria,Smith,customer936@email.com,2024-10-20,San Jose,AZ,USA
+CUST_000937,Emma,Martinez,customer937@email.com,2024-11-28,Philadelphia,CA,USA
+CUST_000938,Lisa,Rodriguez,customer938@email.com,2025-05-16,Chicago,TX,USA
+CUST_000939,Jane,Rodriguez,customer939@email.com,2025-06-16,San Antonio,TX,USA
+CUST_000940,Alex,Miller,customer940@email.com,2025-07-20,Philadelphia,TX,USA
+CUST_000941,Sarah,Garcia,customer941@email.com,2025-03-20,Philadelphia,AZ,USA
+CUST_000942,Sarah,Martinez,customer942@email.com,2024-12-08,San Diego,TX,USA
+CUST_000943,John,Johnson,customer943@email.com,2024-09-28,Philadelphia,CA,USA
+CUST_000944,Sarah,Martinez,customer944@email.com,2024-10-22,Houston,NY,USA
+CUST_000945,Lisa,Miller,customer945@email.com,2025-07-09,San Antonio,AZ,USA
+CUST_000946,Alex,Jones,customer946@email.com,2025-08-24,Dallas,PA,USA
+CUST_000947,Alex,Rodriguez,customer947@email.com,2025-01-20,San Diego,NY,USA
+CUST_000948,David,Brown,customer948@email.com,2025-03-25,Dallas,CA,USA
+CUST_000949,Jane,Williams,customer949@email.com,2024-12-04,Dallas,NY,USA
+CUST_000950,Jane,Brown,customer950@email.com,2024-09-27,Houston,TX,USA
+CUST_000951,Jane,Brown,customer951@email.com,2024-12-04,San Antonio,CA,USA
+CUST_000952,Mike,Smith,customer952@email.com,2025-01-13,Philadelphia,NY,USA
+CUST_000953,Jane,Johnson,customer953@email.com,2025-08-09,Chicago,AZ,USA
+CUST_000954,Alex,Johnson,customer954@email.com,2024-11-15,Houston,AZ,USA
+CUST_000955,Chris,Miller,customer955@email.com,2025-01-18,San Antonio,TX,USA
+CUST_000956,Lisa,Smith,customer956@email.com,2025-02-18,Los Angeles,TX,USA
+CUST_000957,John,Martinez,customer957@email.com,2025-08-04,San Jose,NY,USA
+CUST_000958,Jane,Garcia,customer958@email.com,2024-12-22,Los Angeles,AZ,USA
+CUST_000959,David,Martinez,customer959@email.com,2025-07-23,Phoenix,CA,USA
+CUST_000960,Chris,Miller,customer960@email.com,2024-10-02,New York,CA,USA
+CUST_000961,Mike,Rodriguez,customer961@email.com,2025-05-16,Chicago,TX,USA
+CUST_000962,Alex,Jones,customer962@email.com,2024-10-16,Chicago,AZ,USA
+CUST_000963,Lisa,Smith,customer963@email.com,2024-11-26,Dallas,IL,USA
+CUST_000964,Jane,Smith,customer964@email.com,2025-09-03,San Jose,CA,USA
+CUST_000965,Chris,Rodriguez,customer965@email.com,2024-11-29,Los Angeles,AZ,USA
+CUST_000966,Sarah,Garcia,customer966@email.com,2025-05-20,San Antonio,TX,USA
+CUST_000967,Mike,Williams,customer967@email.com,2025-06-03,Houston,CA,USA
+CUST_000968,David,Brown,customer968@email.com,2025-07-09,Chicago,CA,USA
+CUST_000969,John,Rodriguez,customer969@email.com,2025-01-12,Dallas,CA,USA
+CUST_000970,David,Johnson,customer970@email.com,2025-04-30,Los Angeles,TX,USA
+CUST_000971,Maria,Davis,customer971@email.com,2025-03-20,Philadelphia,IL,USA
+CUST_000972,Sarah,Johnson,customer972@email.com,2025-04-13,San Jose,CA,USA
+CUST_000973,Sarah,Garcia,customer973@email.com,2024-12-31,San Diego,PA,USA
+CUST_000974,Maria,Jones,customer974@email.com,2024-09-15,San Jose,IL,USA
+CUST_000975,Maria,Martinez,customer975@email.com,2025-03-03,Philadelphia,TX,USA
+CUST_000976,Mike,Smith,customer976@email.com,2025-03-29,Houston,TX,USA
+CUST_000977,Chris,Jones,customer977@email.com,2025-03-05,Chicago,PA,USA
+CUST_000978,Emma,Davis,customer978@email.com,2025-01-20,Philadelphia,AZ,USA
+CUST_000979,Emma,Rodriguez,customer979@email.com,2025-07-12,Chicago,CA,USA
+CUST_000980,Jane,Jones,customer980@email.com,2025-06-26,Dallas,TX,USA
+CUST_000981,David,Johnson,customer981@email.com,2025-07-29,New York,TX,USA
+CUST_000982,John,Martinez,customer982@email.com,2024-11-13,San Antonio,CA,USA
+CUST_000983,Sarah,Smith,customer983@email.com,2024-11-27,Phoenix,TX,USA
+CUST_000984,Alex,Davis,customer984@email.com,2024-10-06,Chicago,PA,USA
+CUST_000985,Chris,Brown,customer985@email.com,2024-11-08,Phoenix,IL,USA
+CUST_000986,Emma,Rodriguez,customer986@email.com,2024-12-18,Los Angeles,TX,USA
+CUST_000987,Lisa,Rodriguez,customer987@email.com,2025-08-31,Houston,CA,USA
+CUST_000988,Mike,Rodriguez,customer988@email.com,2025-06-26,San Diego,IL,USA
+CUST_000989,Mike,Martinez,customer989@email.com,2024-11-20,Chicago,CA,USA
+CUST_000990,Lisa,Smith,customer990@email.com,2025-05-16,San Diego,TX,USA
+CUST_000991,Jane,Jones,customer991@email.com,2025-02-28,Houston,NY,USA
+CUST_000992,Sarah,Rodriguez,customer992@email.com,2025-03-05,San Antonio,CA,USA
+CUST_000993,Emma,Smith,customer993@email.com,2025-08-16,Philadelphia,CA,USA
+CUST_000994,Alex,Jones,customer994@email.com,2025-04-24,San Jose,TX,USA
+CUST_000995,Maria,Williams,customer995@email.com,2025-02-25,San Antonio,PA,USA
+CUST_000996,Maria,Johnson,customer996@email.com,2024-12-15,Phoenix,TX,USA
+CUST_000997,Sarah,Rodriguez,customer997@email.com,2025-02-10,Philadelphia,PA,USA
+CUST_000998,Emma,Davis,customer998@email.com,2024-10-31,New York,TX,USA
+CUST_000999,Mike,Davis,customer999@email.com,2025-06-13,Houston,CA,USA
+CUST_001000,Alex,Jones,customer1000@email.com,2025-05-20,Chicago,IL,USA
